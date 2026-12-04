@@ -1,0 +1,3674 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 고2 2학기 기말 영어 전범위 마스터 (55지문)</title>
+  <style>
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-sub: #f8fafc;
+      --bg-indigo-soft: #eef2ff;
+      --bg-emerald-soft: #ecfdf5;
+      --bg-amber-soft: #fffbeb;
+      --bg-rose-soft: #fff1f2;
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --indigo: #4f46e5;
+      --indigo-dark: #3730a3;
+      --emerald: #059669;
+      --emerald-dark: #065f46;
+      --amber: #d97706;
+      --amber-dark: #92400e;
+      --rose: #e11d48;
+      --rose-dark: #9f1239;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .app-header {
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #3730a3 100%);
+      color: #ffffff;
+      padding: 18px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.2);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .app-title {
+      font-size: 1.22rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .app-subtitle {
+      font-size: 0.8rem;
+      color: #c7d2fe;
+      margin-top: 2px;
+    }
+
+    .mode-tabs {
+      display: flex;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.38);
+      padding: 5px;
+      border-radius: 12px;
+      width: 100%;
+    }
+
+    @media (min-width: 740px) {
+      .mode-tabs {
+        width: auto;
+      }
+      .app-title {
+        font-size: 1.38rem;
+      }
+    }
+
+    .mode-tab {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: #e0e7ff;
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 10px 15px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .mode-tab:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .mode-tab.active {
+      background: #ffffff;
+      color: var(--indigo-dark);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Filter Panel */
+    .filter-panel {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 11px;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-sub);
+      color: var(--text-sub);
+      font-size: 0.81rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--indigo);
+      color: var(--indigo);
+    }
+
+    .pill-btn.active {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #ffffff;
+    }
+
+    .pill-btn.star-pill.active {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #ffffff;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 9px 36px 9px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      background: var(--bg-sub);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--indigo);
+      background: #ffffff;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 1rem;
+      cursor: pointer;
+      display: none;
+    }
+
+    .count-badge {
+      font-size: 0.83rem;
+      font-weight: 800;
+      color: var(--indigo-dark);
+      background: var(--bg-indigo-soft);
+      padding: 7px 13px;
+      border-radius: 10px;
+    }
+
+    .exclude-notice {
+      margin-top: 9px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--amber-dark);
+      background: var(--bg-amber-soft);
+      border: 1px solid #fde68a;
+      padding: 6px 12px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Main Content */
+    .main-area {
+      padding: 18px 16px 56px;
+    }
+
+    /* Global Study Controls (Tab 1) */
+    .study-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text-main);
+      font-size: 0.83rem;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--bg-sub);
+    }
+
+    .ctrl-btn.on-indigo {
+      background: var(--bg-indigo-soft);
+      border-color: var(--indigo);
+      color: var(--indigo-dark);
+    }
+
+    .ctrl-btn.on-amber {
+      background: var(--bg-amber-soft);
+      border-color: var(--amber);
+      color: var(--amber-dark);
+    }
+
+    .ctrl-btn.on-emerald {
+      background: var(--bg-emerald-soft);
+      border-color: var(--emerald);
+      color: var(--emerald-dark);
+    }
+
+    .ctrl-hint {
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    /* Passage Card */
+    .passage-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .passage-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 18px;
+      background: var(--bg-sub);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cat-tag {
+      font-size: 0.73rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--bg-indigo-soft);
+      color: var(--indigo-dark);
+    }
+
+    .cat-tag.c-m2 { background: #e0f2fe; color: #0369a1; }
+    .cat-tag.c-sl { background: #f3e8ff; color: #6b21a8; }
+    .cat-tag.c-test { background: #ecfdf5; color: #065f46; }
+    .cat-tag.c-text { background: #fef3c7; color: #92400e; }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .star-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 1.08rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .star-btn.starred {
+      background: var(--bg-amber-soft);
+      border-color: #fbbf24;
+    }
+
+    .card-body {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    /* Sentence Block */
+    .sentence-block {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      background: #ffffff;
+    }
+
+    .sentence-block.key-block {
+      border-left: 4px solid var(--emerald);
+      background: #fafdfb;
+    }
+
+    .sentence-block.first-block {
+      border-left: 4px solid var(--indigo);
+    }
+
+    .sent-label-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .sent-badge {
+      font-size: 0.77rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .sent-badge.first {
+      background: var(--bg-indigo-soft);
+      color: var(--indigo-dark);
+    }
+
+    .sent-badge.key {
+      background: var(--bg-emerald-soft);
+      color: var(--emerald-dark);
+    }
+
+    .sent-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .mini-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-sub);
+      color: var(--text-sub);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--indigo);
+      color: var(--indigo);
+    }
+
+    .mini-btn.active-hide {
+      background: var(--bg-amber-soft);
+      border-color: var(--amber);
+      color: var(--amber-dark);
+    }
+
+    /* Chunked English Display */
+    .chunk-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 5px;
+      font-size: 1.01rem;
+      line-height: 1.75;
+      color: #0f172a;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .plain-eng {
+      font-size: 1.01rem;
+      line-height: 1.65;
+      color: #0f172a;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .chunk-unit {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 2px 7px;
+    }
+
+    .chunk-ko {
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--indigo-dark);
+      background: var(--bg-indigo-soft);
+      padding: 1px 6px;
+      border-radius: 5px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s;
+    }
+
+    .key-block .chunk-ko {
+      color: var(--emerald-dark);
+      background: var(--bg-emerald-soft);
+    }
+
+    .chunk-ko.masked {
+      background: #cbd5e1;
+      color: transparent !important;
+      position: relative;
+      min-width: 44px;
+    }
+
+    .chunk-ko.masked::after {
+      content: "힌트";
+      color: #475569;
+      font-size: 0.71rem;
+      font-weight: 800;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .slash-sep {
+      color: #94a3b8;
+      font-weight: 800;
+      margin: 0 2px;
+    }
+
+    /* Practice Textarea */
+    .practice-box {
+      margin: 8px 0 10px;
+      display: none;
+    }
+
+    .practice-box.open {
+      display: block;
+    }
+
+    .practice-input {
+      width: 100%;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 0.88rem;
+      font-family: inherit;
+      resize: vertical;
+      min-height: 54px;
+      background: #fffdf7;
+    }
+
+    .practice-input:focus {
+      outline: none;
+      border-color: var(--amber);
+      border-style: solid;
+    }
+
+    /* Natural Translation & Tip Box */
+    .trans-box {
+      background: var(--bg-sub);
+      border-radius: 9px;
+      padding: 10px 13px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .trans-box.hidden {
+      display: none;
+    }
+
+    .trans-ko {
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 5px;
+    }
+
+    .tip-ko {
+      font-size: 0.81rem;
+      color: var(--text-sub);
+    }
+
+    /* Topic Footer */
+    .topic-footer {
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+    }
+
+    .topic-toggle-btn {
+      width: 100%;
+      border: 1px solid #fde68a;
+      background: var(--bg-amber-soft);
+      color: var(--amber-dark);
+      font-size: 0.84rem;
+      font-weight: 800;
+      padding: 8px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .topic-content {
+      display: none;
+      margin-top: 8px;
+      padding: 12px 14px;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 9px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #78350f;
+    }
+
+    .topic-content.open {
+      display: block;
+    }
+
+    .pillar-preview-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      margin-top: 9px;
+    }
+
+    @media (min-width: 640px) {
+      .pillar-preview-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pillar-mini-card {
+      background: #ffffff;
+      border: 1px solid #fde68a;
+      border-radius: 7px;
+      padding: 6px 9px;
+      font-size: 0.78rem;
+      color: #92400e;
+    }
+
+    /* =========================================================================
+       TAB 2: EXPANDED SUBJECTIVE RUBRIC TEST STYLES
+       ========================================================================= */
+    .quiz-wrapper {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .quiz-config-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .config-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .config-label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--text-sub);
+      min-width: 84px;
+    }
+
+    .cfg-chip {
+      border: 1px solid var(--border);
+      background: var(--bg-sub);
+      color: var(--text-sub);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+
+    .cfg-chip:hover {
+      border-color: var(--indigo);
+      color: var(--indigo);
+    }
+
+    .cfg-chip.active {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #ffffff;
+    }
+
+    .cfg-chip.active-strict {
+      background: var(--rose);
+      border-color: var(--rose);
+      color: #ffffff;
+    }
+
+    .cfg-chip.active-amber {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #ffffff;
+    }
+
+    /* Stats Dashboard */
+    .stats-dashboard {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .stats-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .stat-box {
+      background: var(--bg-sub);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .stat-lbl {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--indigo), var(--emerald));
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    /* Quiz Question Card */
+    .quiz-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .qtype-badge {
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .quiz-sent-box {
+      background: var(--bg-sub);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--indigo);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+    .quiz-sent-box.key-type {
+      border-left-color: var(--emerald);
+    }
+
+    .quiz-sent-box.hint-type {
+      border-left-color: var(--amber);
+      background: #fffdf5;
+    }
+
+    .quiz-sent-label {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--indigo-dark);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .quiz-eng-text {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.62;
+    }
+
+    .rubric-guide-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      background: var(--bg-indigo-soft);
+      border: 1px solid #c7d2fe;
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--indigo-dark);
+      margin-top: 8px;
+    }
+
+    .quiz-textarea {
+      width: 100%;
+      min-height: 92px;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.98rem;
+      font-family: inherit;
+      margin-top: 8px;
+      margin-bottom: 12px;
+      resize: vertical;
+    }
+
+    .quiz-textarea:focus {
+      outline: none;
+      border-color: var(--indigo);
+    }
+
+    .quiz-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .primary-btn {
+      background: var(--indigo);
+      color: #ffffff;
+      border: none;
+      font-size: 0.92rem;
+      font-weight: 800;
+      padding: 11px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .primary-btn:hover {
+      background: var(--indigo-dark);
+    }
+
+    .secondary-btn {
+      background: var(--bg-sub);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 11px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .secondary-btn:hover {
+      background: #e2e8f0;
+    }
+
+    /* Detailed Rubric Breakdown Feedback */
+    .feedback-panel {
+      margin-top: 18px;
+      border-radius: 14px;
+      padding: 18px;
+      border: 1.5px solid var(--border);
+    }
+
+    .feedback-panel.tier-perfect {
+      background: var(--bg-emerald-soft);
+      border-color: #34d399;
+    }
+
+    .feedback-panel.tier-partial {
+      background: var(--bg-amber-soft);
+      border-color: #fbbf24;
+    }
+
+    .feedback-panel.tier-fail {
+      background: var(--bg-rose-soft);
+      border-color: #fda4af;
+    }
+
+    .fb-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .fb-status {
+      font-size: 1.04rem;
+      font-weight: 800;
+    }
+
+    .tier-perfect .fb-status { color: var(--emerald-dark); }
+    .tier-partial .fb-status { color: var(--amber-dark); }
+    .tier-fail .fb-status { color: var(--rose-dark); }
+
+    .rubric-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 680px) {
+      .rubric-cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .rubric-item {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 11px 12px;
+      border: 1.5px solid #e2e8f0;
+    }
+
+    .rubric-item.met {
+      border-color: #6ee7b7;
+      background: #f6fef9;
+    }
+
+    .rubric-item.missed {
+      border-color: #fca5a5;
+      background: #fff8f8;
+    }
+
+    .rubric-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    .rubric-item.met .rubric-item-top { color: var(--emerald-dark); }
+    .rubric-item.missed .rubric-item-top { color: var(--rose-dark); }
+
+    .rubric-item-desc {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .rubric-item-match {
+      font-size: 0.75rem;
+      color: var(--text-sub);
+    }
+
+    .fb-model {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: #0f172a;
+      border: 1px solid rgba(0, 0, 0, 0.09);
+      margin-bottom: 12px;
+    }
+
+    .refine-box {
+      background: #ffffff;
+      border: 1.5px dashed var(--amber);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+
+    .approve-btn {
+      background: var(--emerald);
+      color: #ffffff;
+      border: none;
+      font-size: 0.86rem;
+      font-weight: 800;
+      padding: 10px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 46px 20px;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      color: var(--text-sub);
+    }
+
+    .hidden-view {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1 class="app-title">📚 2026 고2 2학기 기말 영어 전범위 마스터 (55지문)</h1>
+          <p class="app-subtitle">10월 모고 18~45 · 수특L 테스트편(실제 범위 15지문) · 수특L 20·22/영독연 · 교과서 3과</p>
+        </div>
+        <div class="mode-tabs" role="tablist">
+          <button id="tabBtnStudy" class="mode-tab active" onclick="switchTab('study')">🔍 첫문장 &amp; 요지 정밀 해석</button>
+          <button id="tabBtnQuiz" class="mode-tab" onclick="switchTab('quiz')">✍️ 주제암기 주관식 심화 테스트</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Filter & Search Bar -->
+  <section class="filter-panel">
+    <div class="container">
+      <div class="filter-pills" id="categoryPills">
+        <button class="pill-btn active" data-cat="ALL" onclick="setCategory('ALL')">전체 (55지문)</button>
+        <button class="pill-btn" data-cat="10월 모고 18~30" onclick="setCategory('10월 모고 18~30')">10월 모고 18~30 (13지문)</button>
+        <button class="pill-btn" data-cat="10월 모고 31~45" onclick="setCategory('10월 모고 31~45')">10월 모고 31~45 (12지문)</button>
+        <button class="pill-btn" data-cat="수특L 20·22/영독연" onclick="setCategory('수특L 20·22/영독연')">수특L 20·22/영독연 (8지문)</button>
+        <button class="pill-btn" data-cat="수특L 테스트편" onclick="setCategory('수특L 테스트편')">수특L 테스트편 (15지문)</button>
+        <button class="pill-btn" data-cat="교과서 3과" onclick="setCategory('교과서 3과')">교과서 3과 (7지문)</button>
+        <button class="pill-btn star-pill" data-cat="STARRED" onclick="setCategory('STARRED')">⭐ 찜한 지문 (<span id="starCountBadge">0</span>)</button>
+      </div>
+      <div class="search-row">
+        <div class="search-box">
+          <input id="searchInput" type="text" class="search-input" placeholder="지문 번호, 제목, 핵심 키워드 검색... (예: 바이러스, 너도밤나무, 31번, 아리스토텔레스)" oninput="handleSearch(this.value)" />
+          <button id="searchClearBtn" class="search-clear" onclick="clearSearch()" title="검색어 지우기">✕</button>
+        </div>
+        <div class="count-badge" id="filteredCountBadge">표시 중: 55 / 55지문</div>
+      </div>
+      <div class="exclude-notice">
+        <span>📢</span>
+        <span>수특Light 테스트편 제외 문항(1, 8, 10, 11, 15, 18~21, 26~28번)이 제외된 실제 시험 범위 55지문입니다.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Area -->
+  <main class="main-area">
+    <div class="container">
+
+      <!-- TAB 1: Intensive Reading -->
+      <div id="studyView">
+        <div class="study-controls">
+          <div class="toggle-group">
+            <button id="btnToggleSlash" class="ctrl-btn on-indigo" onclick="toggleSlash()">✂️ 끊어 읽기(/) 표시: ON</button>
+            <button id="btnToggleMask" class="ctrl-btn" onclick="toggleMask()">🙈 전체 해석 가리기 (직독직해+전체해석): OFF</button>
+            <button id="btnToggleAllPractice" class="ctrl-btn" onclick="toggleAllPractice()">✏️ 직접 해석 연습창 열기: OFF</button>
+          </div>
+          <span class="ctrl-hint">💡 전체 또는 개별 문장 해석을 숨기면 직독직해 말풍선도 함께 가려지며, <b>[힌트]</b>를 눌러 개별 확인이 가능합니다.</span>
+        </div>
+        <div id="passageList" class="passage-list"></div>
+      </div>
+
+      <!-- TAB 2: Expanded Subjective Rubric Test -->
+      <div id="quizView" class="hidden-view">
+        <div class="quiz-wrapper">
+
+          <!-- Quiz Configuration Panel -->
+          <div class="quiz-config-panel">
+            <div class="config-row">
+              <span class="config-label">📚 출제 범위</span>
+              <button class="cfg-chip active" data-qscope="FILTER" onclick="setQuizScope('FILTER')">현재 선택 필터 지문</button>
+              <button class="cfg-chip" data-qscope="ALL55" onclick="setQuizScope('ALL55')">전 범위 (55지문)</button>
+              <button class="cfg-chip" data-qscope="STARRED" onclick="setQuizScope('STARRED')">⭐ 찜한 지문만</button>
+              <button class="cfg-chip" data-qscope="WEAK" onclick="setQuizScope('WEAK')">🔁 오답·부분정답 집중 복습 (<span id="weakPoolCount">0</span>)</button>
+            </div>
+
+            <div class="config-row">
+              <span class="config-label">🔢 문항 수량</span>
+              <button class="cfg-chip" data-qcount="15" onclick="setQuizCount(15)">15문항</button>
+              <button class="cfg-chip" data-qcount="30" onclick="setQuizCount(30)">30문항</button>
+              <button class="cfg-chip active" data-qcount="55" onclick="setQuizCount(55)">55문항 (전 지문 1회독)</button>
+              <button class="cfg-chip" data-qcount="110" onclick="setQuizCount(110)">110문항 (2유형 확장)</button>
+              <button class="cfg-chip" data-qcount="165" onclick="setQuizCount(165)">165문항 (55지문×3유형 풀마스터)</button>
+            </div>
+
+            <div class="config-row">
+              <span class="config-label">🧩 출제 유형</span>
+              <button class="cfg-chip active" data-qtype="MIX" onclick="setQuizPromptType('MIX')">혼합 출제 (첫문장+요지+심화단서)</button>
+              <button class="cfg-chip" data-qtype="FIRST" onclick="setQuizPromptType('FIRST')">유형 1: 첫 문장만 보고 주제 쓰기</button>
+              <button class="cfg-chip" data-qtype="KEY" onclick="setQuizPromptType('KEY')">유형 2: 핵심 요지 문장만 보고 쓰기</button>
+              <button class="cfg-chip" data-qtype="CLUE" onclick="setQuizPromptType('CLUE')">유형 3: 실전 심화 (첫문장+키워드힌트)</button>
+            </div>
+
+            <div class="config-row" style="justify-content: space-between;">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+                <span class="config-label">⚖️ 채점 기준</span>
+                <button id="btnStrictOn" class="cfg-chip active-strict" onclick="setStrictMode(true)">🔥 꼼꼼 채점 모드 (3대 핵심 요소 모두 충족 시 통과)</button>
+                <button id="btnStrictOff" class="cfg-chip" onclick="setStrictMode(false)">⚖️ 표준 채점 모드 (2개 이상 충족 시 통과)</button>
+              </div>
+              <button class="cfg-chip" onclick="rebuildQuizSession(true)" style="background:#eef2ff; color:#3730a3; border-color:#c7d2fe;">🔀 새 문제 세트 섞기</button>
+            </div>
+          </div>
+
+          <!-- Session Stats Dashboard -->
+          <div class="stats-dashboard">
+            <div class="stats-grid">
+              <div class="stat-box">
+                <div class="stat-num" id="statPos">1 / 55</div>
+                <div class="stat-lbl">현재 문항 번호</div>
+              </div>
+              <div class="stat-box" style="background:#ecfdf5; border-color:#a7f3d0;">
+                <div class="stat-num" id="statPerfect" style="color:var(--emerald-dark);">0</div>
+                <div class="stat-lbl">완벽 통과 (3/3)</div>
+              </div>
+              <div class="stat-box" style="background:#fffbeb; border-color:#fde68a;">
+                <div class="stat-num" id="statPartial" style="color:var(--amber-dark);">0</div>
+                <div class="stat-lbl">부분 정답 (2/3)</div>
+              </div>
+              <div class="stat-box" style="background:#fff1f2; border-color:#fecdd3;">
+                <div class="stat-num" id="statFail" style="color:var(--rose-dark);">0</div>
+                <div class="stat-lbl">오답 (0~1/3)</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num" id="statAcc" style="color:var(--indigo-dark);">0%</div>
+                <div class="stat-lbl">완벽 통과율</div>
+              </div>
+            </div>
+            <div class="progress-bar-bg">
+              <div id="quizProgressBar" class="progress-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- Question Card -->
+          <div id="quizCardContainer"></div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE 55-PASSAGE DATASET WITH 3-PILLAR STRICT GRADING RUBRICS
+    // =========================================================================
+    const PASSAGES = [
+      // [10월 모고 18~30: 13지문]
+      {
+        id: 1,
+        category: "10월 모고 18~30",
+        title: "10월 모고 18번 (목적 추론 - 학교 사생활 보호 및 안전 강화 제안)",
+        first: {
+          chunks: [
+            ["I am writing", "저는 글을 쓰고 있습니다"],
+            ["as the head student", "학생회장으로서"],
+            ["because many students have expressed", "많은 학생들이 표현했기 때문에"],
+            ["their concerns", "그들의 우려를"],
+            ["about the recent security incidents", "최근의 보안(안전) 사건들에 대해"],
+            ["at nearby schools.", "인근 학교들에서 발생한"]
+          ],
+          ko: "인근 학교에서 발생한 최근 안전 사건들에 대해 많은 학생이 우려를 표명했기에 학생회장으로서 이 글을 씁니다.",
+          tip: "because절이 학생회장이 학교 측에 건의 편지를 쓰게 된 배경을 밝힙니다."
+        },
+        key: {
+          chunks: [
+            ["We propose", "우리는 제안합니다"],
+            ["a few measures", "몇 가지 조치들을"],
+            ["to increase", "높이기 위한"],
+            ["students' privacy and safety.", "학생들의 사생활 보호와 안전을"]
+          ],
+          ko: "우리는 학생들의 사생활 보호와 안전을 강화하기 위한 몇 가지 방안을 제안합니다.",
+          tip: "propose + 목적어 + to부정사 구조로 글의 핵심 목적을 직접 제시합니다."
+        },
+        topic: "인근 학교의 안전 사건에 대한 학생들의 우려를 반영해 학교 주변 나무 심기와 CCTV·경비원 추가 등 학생의 사생활 보호 및 안전 강화 방안을 제안한다.",
+        rubric: [
+          { label: "핵심 대상/배경", desc: "학교 학생 안전·사생활 우려", keys: ["학교", "학생", "우려", "사건", "보안", "인근"] },
+          { label: "구체적 방안/조건", desc: "나무 심기·CCTV·경비원 등 조치", keys: ["나무", "CCTV", "경비", "방안", "조치", "시설", "출입"] },
+          { label: "핵심 결론/목적", desc: "사생활 보호 및 안전 강화 제안", keys: ["사생활", "보호", "안전", "강화", "높이", "제안", "건의"] }
+        ]
+      },
+      {
+        id: 2,
+        category: "10월 모고 18~30",
+        title: "10월 모고 19번 (심경 추론 - 무대 공포증 극복)",
+        first: {
+          chunks: [
+            ["Beryl was standing", "Beryl은 서 있었습니다"],
+            ["on stage", "무대 위에"],
+            ["for her singing performance", "그녀의 노래 공연을 위해"],
+            ["at the school festival.", "학교 축제에서"]
+          ],
+          ko: "Beryl은 학교 축제에서 노래 공연을 하기 위해 무대 위에 서 있었습니다.",
+          tip: "과거진행형(was standing)으로 무대 위 긴장된 순간의 현장감을 나타냅니다."
+        },
+        key: {
+          chunks: [
+            ["The weight on her shoulders", "그녀의 어깨 위 무게(부담감)가"],
+            ["slowly lifted,", "서서히 사라졌고,"],
+            ["and the words began to flow", "그리고 가사들이 흘러나오기 시작했습니다"],
+            ["more easily.", "더 수월하게"]
+          ],
+          ko: "그녀의 어깨를 짓누르던 부담감이 서서히 사라졌고, 가사가 한결 수월하게 흘러나오기 시작했습니다.",
+          tip: "긴장(nervous)에서 안도와 자신감(relieved/confident)으로 심경이 전환되는 문장입니다."
+        },
+        topic: "학교 축제 무대에서 가사를 잊을까 봐 긴장했던 Beryl이 친구의 응원을 떠올리며 용기를 얻어 성공적으로 노래 공연을 마쳤다.",
+        rubric: [
+          { label: "핵심 인물/상황", desc: "축제 무대 위 노래 공연 상황", keys: ["축제", "무대", "공연", "노래", "가사", "Beryl"] },
+          { label: "심경 변화 계기", desc: "긴장·공포에서 친구 응원으로 용기 얻음", keys: ["긴장", "공포", "불안", "응원", "용기", "부담"] },
+          { label: "핵심 결과", desc: "안도감과 함께 공연 성공", keys: ["성공", "안도", "자신감", "마치", "해내", "수월"] }
+        ]
+      },
+      {
+        id: 3,
+        category: "10월 모고 18~30",
+        title: "10월 모고 20번 (주장 추론 - 정원사형 부모의 역할)",
+        first: {
+          chunks: [
+            ["Life is full of", "인생은 ~로 가득 차 있습니다"],
+            ["possibilities.", "가능성들로"]
+          ],
+          ko: "인생은 가능성으로 가득 차 있습니다.",
+          tip: "be full of(~로 가득 차다)를 활용한 선언문으로 열린 양육 태도를 환기합니다."
+        },
+        key: {
+          chunks: [
+            ["As parents, our role should be", "부모로서 우리의 역할은 ~이어야 합니다"],
+            ["that of gardeners,", "정원사의 역할,"],
+            ["providing sunlight, rain, and fertile soil,", "햇빛과 비, 비옥한 토양을 제공하면서,"],
+            ["allowing children to grow naturally", "아이들이 자연스럽게 자라도록 허용하는"],
+            ["at their own pace.", "그들 자신의 속도로"]
+          ],
+          ko: "부모로서 우리의 역할은 햇빛과 비, 비옥한 토양을 제공하여 아이들이 각자의 속도에 맞춰 자연스럽게 성장하도록 돕는 정원사의 역할이어야 합니다.",
+          tip: "that은 our role을 가리키며 분사구문(providing..., allowing...)이 정원사의 역할을 설명합니다."
+        },
+        topic: "부모는 자녀를 이상적 틀에 끼워 맞추는 목수가 아니라 적절한 환경을 제공해 자녀가 자신의 속도로 자율적이고 자연스럽게 성장하도록 돕는 정원사가 되어야 한다.",
+        rubric: [
+          { label: "핵심 대상/비유", desc: "부모 역할과 정원사(목수 대비)", keys: ["부모", "양육", "정원사", "목수", "역할"] },
+          { label: "작용 원리/조건", desc: "통제 대신 적절한 환경·자율성 제공", keys: ["환경", "자율", "틀", "통제", "제공", "자연"] },
+          { label: "핵심 결론/목표", desc: "자녀가 자신의 속도로 자연스럽게 성장", keys: ["자녀", "아이", "속도", "성장", "자라", "발달"] }
+        ]
+      },
+      {
+        id: 4,
+        category: "10월 모고 18~30",
+        title: "10월 모고 21번 (함축 의미 추론 - 시간의 가치를 반영하는 이자율)",
+        first: {
+          chunks: [
+            ["To see", "알아보기 위해"],
+            ["how borrowing and lending changes", "돈을 빌리고 빌려주는 것이 어떻게 바꾸는지"],
+            ["a person's worldview,", "한 사람의 세계관을,"],
+            ["consider", "생각해 보라"],
+            ["what the rate of interest does", "이자율이 무엇을 하는지"],
+            ["to people's perception of time.", "시간에 대한 사람들의 인식에"]
+          ],
+          ko: "돈을 빌리고 빌려주는 일이 사람의 세계관을 어떻게 바꾸는지 알아보려면, 이자율이 시간에 대한 사람들의 인식에 어떤 작용을 하는지 생각해 보라.",
+          tip: "목적의 to부정사(To see)와 명령문(consider + 간접의문문)으로 핵심 화두를 제시합니다."
+        },
+        key: {
+          chunks: [
+            ["This price factors in", "이 가격(이자율)은 계산에 포함합니다"],
+            ["the value of time.", "시간의 가치를"],
+            ["To put it another way,", "달리 말하자면,"],
+            ["a bird in the hand is worth", "손 안의 새 한 마리가 ~의 가치가 있습니다"],
+            ["two in the bush.", "덤불 속의 두 마리만큼"]
+          ],
+          ko: "이 가격(이자)에는 시간의 가치가 반영되어 있다. 달리 말하면, 손 안의 새 한 마리가 덤불 속 새 두 마리만큼의 가치가 있다.",
+          tip: "factor in(~을 반영하다)과 속담의 비유적 의미를 시간 가치와 연결해 이해해야 합니다."
+        },
+        topic: "이자율은 기회비용과 미래 위험을 반영한 대출금의 가격으로, 불확실한 미래의 가치보다 현재 확보한 확실한 가치가 더 큼을 보여준다.",
+        rubric: [
+          { label: "핵심 소재", desc: "이자율(대출의 가격)과 시간 인식", keys: ["이자", "금리", "대출", "시간", "가격"] },
+          { label: "작동 원리", desc: "기회비용·위험·시간 가치 반영", keys: ["가치", "기회비용", "위험", "반영", "인식"] },
+          { label: "핵심 결론", desc: "불확실한 미래보다 현재의 확실한 가치가 더 큼", keys: ["현재", "미래", "확실", "불확실", "크다", "더", "손안"] }
+        ]
+      },
+      {
+        id: 5,
+        category: "10월 모고 18~30",
+        title: "10월 모고 22번 (요지 추론 - 콘텐츠 제작자의 사회적·환경적 책임)",
+        first: {
+          chunks: [
+            ["Social and environmental responsibility", "사회적 그리고 환경적 책임은"],
+            ["has become", "되어 왔습니다"],
+            ["an increasingly important ethical consideration", "점점 더 중요한 윤리적 고려 사항이"],
+            ["for content creators.", "콘텐츠 제작자들에게"]
+          ],
+          ko: "사회적·환경적 책임은 콘텐츠 제작자들에게 점점 더 중요한 윤리적 고려 사항이 되어 왔습니다.",
+          tip: "현재완료(has become)를 통해 콘텐츠 제작 환경의 지속적 변화 추세를 나타냅니다."
+        },
+        key: {
+          chunks: [
+            ["Ethical content creators", "윤리적인 콘텐츠 제작자들은"],
+            ["not only focus on promoting", "홍보하는 데 집중할 뿐만 아니라"],
+            ["their products or services", "자신들의 제품이나 서비스를"],
+            ["but also consider", "또한 고려합니다"],
+            ["the values and causes they support,", "그들이 지지하는 가치와 대의를,"],
+            ["ensuring that their content aligns with", "자신들의 콘텐츠가 ~와 일치하도록 보장하면서"],
+            ["their social and environmental principles.", "그들의 사회적·환경적 원칙들과"]
+          ],
+          ko: "윤리적인 콘텐츠 제작자는 제품이나 서비스 홍보에만 집중하지 않고 자신이 지지하는 가치와 대의도 고려하여, 콘텐츠가 사회적·환경적 원칙에 부합하도록 한다.",
+          tip: "not only A but also B 상관접속사와 분사구문(ensuring that...)이 요지를 집약합니다."
+        },
+        topic: "윤리적인 콘텐츠 제작자는 단순한 제품 홍보뿐 아니라 사회적·환경적 가치와 원칙에 부합하는 콘텐츠를 제작해 윤리적 책임을 다해야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "윤리적 콘텐츠 제작자", keys: ["콘텐츠", "제작자", "크리에이터", "윤리"] },
+          { label: "행동 조건", desc: "단순 홍보를 넘어 사회적·환경적 가치 고려", keys: ["사회", "환경", "가치", "원칙", "대의", "홍보"] },
+          { label: "핵심 결론", desc: "사회적·환경적 책임을 다해야 함", keys: ["책임", "부합", "일치", "영향", "고려", "다해"] }
+        ]
+      },
+      {
+        id: 6,
+        category: "10월 모고 18~30",
+        title: "10월 모고 23번 (주제 추론 - 문어 다리의 직접적 환경 상호작용 메커니즘)",
+        first: {
+          chunks: [
+            ["Research on cephalopod neurobiology", "두족류 신경생물학에 관한 연구는"],
+            ["suggests that", "~라는 점을 시사합니다"],
+            ["an octopus possesses", "문어가 보유하고 있다는 것을"],
+            ["roughly five hundred million neurons.", "대략 5억 개의 뉴런을"]
+          ],
+          ko: "두족류 신경생물학 연구에 따르면 문어는 대략 5억 개의 뉴런을 가지고 있습니다.",
+          tip: "무생물 주어(Research) + suggests that 구조로 과학적 연구 결과를 도입합니다."
+        },
+        key: {
+          chunks: [
+            ["Instead, the arms function as", "대신에, 그 다리들은 ~로서 기능합니다"],
+            ["highly capable extensions", "매우 유능한 확장 부위로서"],
+            ["of the nervous system", "신경계의"],
+            ["that interact with the environment directly.", "환경과 직접적으로 상호작용하는"]
+          ],
+          ko: "대신에, 다리는 환경과 직접적으로 상호작용하는 신경계의 매우 유능한 확장 부위로서 기능합니다.",
+          tip: "주격 관계대명사 that의 선행사는 extensions이며, 직접 상호작용(directly)이 핵심입니다."
+        },
+        topic: "문어는 신경계의 절반 이상이 다리에 분포해 뇌의 상세 지시 없이 독립적으로 움직이며, 빨판으로 접촉 환경과 직접 상호작용한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "문어 다리의 신경계(뉴런·빨판)", keys: ["문어", "다리", "신경", "뉴런", "빨판", "두족류"] },
+          { label: "작동 원리", desc: "뇌 지시 없이 독립적으로 직접 감지", keys: ["뇌", "독립", "직접", "화학", "감지", "탐지"] },
+          { label: "핵심 결론", desc: "환경과 직접 상호작용하는 메커니즘", keys: ["환경", "상호작용", "기능", "움직", "확장"] }
+        ]
+      },
+      {
+        id: 7,
+        category: "10월 모고 18~30",
+        title: "10월 모고 24번 (제목 추론 - 아리스토텔레스 윤리 철학의 한계)",
+        first: {
+          chunks: [
+            ["Consistent though he may be,", "그가 아무리 일관적일지라도,"],
+            ["some of Aristotle's ideas", "아리스토텔레스의 사상 중 일부는"],
+            ["meet us today as strange.", "오늘날 우리에게 낯설게(이상하게) 다가옵니다"]
+          ],
+          ko: "비록 그가 일관적이었을지라도, 아리스토텔레스의 일부 사상은 오늘날 우리에게 낯설게 다가옵니다.",
+          tip: "'형용사 + though + 주어 + may be'는 양보의 도치 구문입니다."
+        },
+        key: {
+          chunks: [
+            ["It serves us to remember", "기억하는 것이 우리에게 도움이 됩니다"],
+            ["that every great thinker is of her own time", "모든 위대한 사상가는 자신의 시대에 속해 있고"],
+            ["and speaks to a particular audience,", "특정한 청중에게 말한다는 것을,"],
+            ["and certainly Aristotle is no exception.", "그리고 분명 아리스토텔레스도 예외가 아닙니다"]
+          ],
+          ko: "모든 위대한 사상가는 자신의 시대에 속해 있으며 특정 청중을 향해 말한다는 점을 기억하는 것이 유익하며, 아리스토텔레스 역시 예외가 아닙니다.",
+          tip: "가주어 It ~ 진주어 to remember 구문으로 시대·계층적 한계를 요약합니다."
+        },
+        topic: "모든 사상가처럼 아리스토텔레스의 윤리 철학 역시 고대 그리스 시대와 특권 엘리트 계층에 갇혀 있어 포용성이 부족한 한계를 지닌다.",
+        rubric: [
+          { label: "핵심 대상", desc: "아리스토텔레스의 윤리 철학·사상", keys: ["아리스토텔레스", "철학", "사상", "윤리", "사상가"] },
+          { label: "원인/조건", desc: "자신의 시대와 특권 엘리트 계층에 국한", keys: ["시대", "고대", "계층", "특권", "엘리트", "청중"] },
+          { label: "핵심 결론", desc: "포용성 부족·오늘날 관점에서의 한계와 결함", keys: ["한계", "결함", "포용", "부족", "낯설", "제약", "예외"] }
+        ]
+      },
+      {
+        id: 8,
+        category: "10월 모고 18~30",
+        title: "10월 모고 25번 (도표 불일치 - 유명인·인플루언서 광고 제품 구매 비율)",
+        first: {
+          chunks: [
+            ["The graph above illustrates", "위 그래프는 보여줍니다"],
+            ["the shares of respondents in seven countries", "7개국 응답자들의 비율을"],
+            ["who purchased products", "제품을 구매한"],
+            ["because celebrities or influencers advertised them", "유명인이나 인플루언서가 그것들을 광고했기 때문에"],
+            ["in 2019 and 2025.", "2019년과 2025년에"]
+          ],
+          ko: "위 그래프는 2019년과 2025년에 유명인이나 인플루언서가 광고했기 때문에 제품을 구매한 7개국 응답자 비율을 보여줍니다.",
+          tip: "주격 관계대명사 who가 respondents를 수식합니다."
+        },
+        key: {
+          chunks: [
+            ["During the same period,", "같은 기간 동안,"],
+            ["South Korea showed the largest increase", "한국이 가장 큰 증가를 보였습니다"],
+            ["in the percentage of respondents", "응답자 비율에서"],
+            ["who purchased those products.", "그 제품들을 구매한"]
+          ],
+          ko: "같은 기간 동안 한국은 해당 제품을 구매한 응답자 비율에서 가장 큰 증가 폭을 보였습니다.",
+          tip: "최상급 표현(the largest increase)이 국가 간 변화 폭 비교의 핵심입니다."
+        },
+        topic: "2019년과 2025년 7개국의 유명인 및 인플루언서 광고 제품 구매 응답자 비율 비교(브라질 최고, 일본 최저, 중국 유일 감소, 한국 최대 증가).",
+        rubric: [
+          { label: "핵심 소재", desc: "유명인·인플루언서 광고 제품 구매", keys: ["유명인", "인플루언서", "광고", "제품", "구매"] },
+          { label: "비교 기준", desc: "2019년과 2025년 7개국 응답자 비율", keys: ["비율", "응답자", "7개국", "2019", "2025", "그래프", "도표"] },
+          { label: "핵심 결과", desc: "국가별 순위 및 한국의 가장 큰 증가 폭", keys: ["비교", "증가", "감소", "한국", "브라질", "변화"] }
+        ]
+      },
+      {
+        id: 9,
+        category: "10월 모고 18~30",
+        title: "10월 모고 26번 (내용 불일치 - 스위스 해양학자 Jacques Piccard의 생애)",
+        first: {
+          chunks: [
+            ["Jacques Piccard was born", "Jacques Piccard는 태어났습니다"],
+            ["on July 28, 1922 in Belgium", "1922년 7월 28일 벨기에에서"],
+            ["to a family of scientists", "과학자 가문에서"],
+            ["famous for exploring both the oceans and the skies.", "바다와 하늘 모두를 탐험한 것으로 유명한"]
+          ],
+          ko: "Jacques Piccard는 1922년 7월 28일 벨기에에서 바다와 하늘을 모두 탐험한 것으로 유명한 과학자 가문에서 태어났습니다.",
+          tip: "형용사구(famous for ~ing)가 앞의 명사를 후치 수식합니다."
+        },
+        key: {
+          chunks: [
+            ["He died on November 1, 2008,", "그는 2008년 11월 1일에 사망했지만,"],
+            ["but his legacy remains", "그의 유산은 남아 있습니다"],
+            ["an inspiration and example", "영감이자 본보기로"],
+            ["for his fellow ocean explorers.", "그의 동료 해양 탐험가들에게"]
+          ],
+          ko: "그는 2008년 11월 1일 세상을 떠났지만, 그의 유산은 동료 해양 탐험가들에게 영감과 본보기로 남아 있습니다.",
+          tip: "인물 일대기의 마무리 문장으로 업적의 의의를 강조합니다."
+        },
+        topic: "심해 잠수정을 개선해 10,916m 잠수 기록을 세우고, 심해 오염 목격 후 해양 환경 보호 단체를 설립한 해양학자 Jacques Piccard의 생애.",
+        rubric: [
+          { label: "핵심 인물", desc: "해양학자 Jacques Piccard", keys: ["Piccard", "피카르", "해양학자", "탐험가", "생애"] },
+          { label: "주요 업적 1", desc: "심해 잠수 탐험 및 기록 달성", keys: ["심해", "잠수", "탐험", "기록", "바다"] },
+          { label: "주요 업적 2", desc: "해양 오염 인식 및 보호 단체 설립", keys: ["보호", "환경", "오염", "단체", "유산"] }
+        ]
+      },
+      {
+        id: 10,
+        category: "10월 모고 18~30",
+        title: "10월 모고 27번 (실용문 불일치 - Skydale 고등학교 3D 프린팅 워크숍)",
+        first: {
+          chunks: [
+            ["Discover the exciting world", "흥미진진한 세계를 발견하세요"],
+            ["of 3D printing!", "3D 프린팅의!"],
+            ["Make your own 3D products easily", "자신만의 3D 제품을 쉽게 만들어 보세요"],
+            ["with your teachers.", "선생님들과 함께"]
+          ],
+          ko: "3D 프린팅의 흥미진진한 세계를 발견하세요! 선생님들과 함께 나만의 3D 제품을 쉽게 만들어 보세요.",
+          tip: "명령문을 연속 사용해 참여를 독려하는 안내문 도입부입니다."
+        },
+        key: {
+          chunks: [
+            ["Registration is only available", "등록은 오직 가능합니다"],
+            ["on our school website", "우리 학교 웹사이트에서만"],
+            ["(www.skydalehigh.edu).", "(www.skydalehigh.edu)"]
+          ],
+          ko: "등록은 오직 우리 학교 웹사이트(www.skydalehigh.edu)에서만 가능합니다.",
+          tip: "only와 같은 제한 부사는 실용문 문제의 핵심 단서입니다."
+        },
+        topic: "Skydale 고등학교에서 열리는 3D 프린팅 워크숍의 활동 일정, 참가비 및 학교 웹사이트 전용 온라인 등록 절차 안내.",
+        rubric: [
+          { label: "핵심 행사", desc: "고등학교 3D 프린팅 워크숍", keys: ["3D", "프린팅", "워크숍", "학교", "제품"] },
+          { label: "세부 내용", desc: "일정·참가비·소프트웨어 설계 활동", keys: ["일정", "참가비", "설계", "출력", "활동"] },
+          { label: "핵심 안내", desc: "학교 웹사이트 온라인 등록 안내", keys: ["안내", "등록", "온라인", "웹사이트", "참여"] }
+        ]
+      },
+      {
+        id: 11,
+        category: "10월 모고 18~30",
+        title: "10월 모고 28번 (실용문 일치 - 2026 한국 문화유산 축제)",
+        first: {
+          chunks: [
+            ["Join us", "함께해 주세요"],
+            ["for the annual Korean Cultural Heritage Festival", "연례 한국 문화유산 축제에"],
+            ["held by Lindenveil Korean Association", "Lindenveil 한인회가 주최하는"],
+            ["and experience the beauty", "그리고 아름다움을 경험해 보세요"],
+            ["of Korean culture!", "한국 문화의!"]
+          ],
+          ko: "Lindenveil 한인회가 주최하는 연례 한국 문화유산 축제에 함께하여 한국 문화의 아름다움을 경험해 보세요!",
+          tip: "과거분사구(held by ~)가 주최 기관을 수식합니다."
+        },
+        key: {
+          chunks: [
+            ["All visitors will receive", "모든 방문객은 받게 됩니다"],
+            ["traditional Korean snacks.", "한국 전통 간식을"]
+          ],
+          ko: "모든 방문객에게 한국 전통 간식이 제공됩니다.",
+          tip: "All visitors 조건은 일치/불일치 검증의 핵심입니다."
+        },
+        topic: "Lindenveil 한인회가 주최하는 연례 한국 문화유산 축제의 개최 일정, 한복·한글·전통놀이 체험 프로그램 및 간식 제공 안내.",
+        rubric: [
+          { label: "핵심 행사", desc: "한국 문화유산 축제", keys: ["한국", "문화", "유산", "축제", "한인회"] },
+          { label: "체험 활동", desc: "한복 체험·한글 쓰기·전통놀이·간식", keys: ["한복", "한글", "놀이", "간식", "체험"] },
+          { label: "핵심 안내", desc: "일정·장소 및 방문객 혜택 안내", keys: ["안내", "일정", "방문객", "제공", "참여"] }
+        ]
+      },
+      {
+        id: 12,
+        category: "10월 모고 18~30",
+        title: "10월 모고 29번 (어법 추론 - 인류 초기 생존과 높은 영아 사망률)",
+        first: {
+          chunks: [
+            ["You might think of survival", "당신은 생존을 ~라고 생각할지도 모릅니다"],
+            ["as a race", "하나의 경주라고"],
+            ["in which a hurdle has to be jumped", "매년 허들을 뛰어넘어야만 하는"],
+            ["every year.", "매년"]
+          ],
+          ko: "당신은 생존을 매년 하나의 허들을 뛰어넘어야 하는 경주라고 생각할지도 모릅니다.",
+          tip: "전치사 + 관계대명사(in which) 뒤에 완전한 수동태 절이 이어집니다."
+        },
+        key: {
+          chunks: [
+            ["Had it been otherwise,", "만약 그렇지 않았더라면,"],
+            ["the huge recent growth", "최근의 거대한 증가는"],
+            ["in human population", "인류 인구의"],
+            ["would have occurred much earlier.", "훨씬 더 일찍 일어났을 것입니다"]
+          ],
+          ko: "만약 그렇지 않았더라면(영아 사망률이 높지 않았더라면), 최근의 폭발적인 인구 증가는 훨씬 더 일찍 일어났을 것입니다.",
+          tip: "가정법 과거완료 도치 구문(Had it been otherwise)이 핵심 인과를 드러냅니다."
+        },
+        topic: "19세기까지 인류는 자연 상태에 가깝게 살며 영유아 사망률이 영장류만큼 높았기 때문에 급격한 인구 증가는 최근에야 일어났다.",
+        rubric: [
+          { label: "핵심 대상", desc: "과거 인류의 생존과 인구 변화", keys: ["인류", "인구", "생존", "19세기", "과거", "영장류"] },
+          { label: "핵심 원인", desc: "높은 영유아 사망률(생존 허들)", keys: ["영아", "유아", "사망", "허들", "자연"] },
+          { label: "핵심 결론", desc: "폭발적 인구 증가가 최근에야 일어남", keys: ["증가", "최근", "일찍", "늦게", "폭발"] }
+        ]
+      },
+      {
+        id: 13,
+        category: "10월 모고 18~30",
+        title: "10월 모고 30번 (어휘 추론 - 말보다 비언어적 메시지를 더 신뢰하는 경향)",
+        first: {
+          chunks: [
+            ["A study by Eva McMahan,", "Eva McMahan에 의한 한 연구는,"],
+            ["professor of speech communication,", "화법 커뮤니케이션 교수인,"],
+            ["confirmed", "입증했습니다"],
+            ["the dominance of nonverbal signals.", "비언어적 신호의 우세를"]
+          ],
+          ko: "화법 커뮤니케이션 교수인 Eva McMahan의 연구는 비언어적 신호의 우세를 입증했습니다.",
+          tip: "동격의 콤마로 연구자를 소개하고 핵심 주제어(nonverbal signals)를 제시합니다."
+        },
+        key: {
+          chunks: [
+            ["This is because", "이것은 ~이기 때문입니다"],
+            ["people trust nonverbal messages", "사람들이 비언어적 메시지를 신뢰하기"],
+            ["more than verbal ones.", "언어적 메시지보다 더 많이"]
+          ],
+          ko: "이는 사람들이 언어적 메시지보다 비언어적 메시지를 더 신뢰하기 때문입니다.",
+          tip: "ones는 앞의 복수명사 messages를 받는 부정대명사입니다."
+        },
+        topic: "언어적 메시지와 비언어적 메시지가 상충할 때 사람들은 비언어적 신호를 더 신뢰하므로 표정·태도와 일치하지 않는 말로 조종하려는 시도는 실패한다.",
+        rubric: [
+          { label: "핵심 대비", desc: "언어적 메시지와 비언어적 신호의 상충", keys: ["비언어", "언어", "신호", "메시지", "표정", "말"] },
+          { label: "심리 기제", desc: "말보다 비언어적 신호를 더 신뢰함", keys: ["신뢰", "믿", "우세", "더", "상충"] },
+          { label: "핵심 결론", desc: "진심과 다른 말로 속이거나 조종하기 어려움", keys: ["실패", "조종", "속이", "일치", "드러나"] }
+        ]
+      },
+
+      // [10월 모고 31~45: 12지문]
+      {
+        id: 14,
+        category: "10월 모고 31~45",
+        title: "10월 모고 31번 (빈칸 추론 - 행동 자동화의 기능)",
+        first: {
+          chunks: [
+            ["A person who lives eighty years", "80년을 사는 사람은"],
+            ["lives some twenty-nine thousand days,", "약 2만 9천 일을 살며,"],
+            ["and the overwhelming majority of the behaviour", "그날들 속에 담긴 행동의 압도적 대다수는"],
+            ["packed into them", "그 안에 채워진"],
+            ["runs on settings laid down,", "설정된 방식대로 작동합니다,"],
+            ["most of them, decades earlier", "그중 대부분은 수십 년 전에 설정되었고"],
+            ["and rarely inspected since.", "그 이후로는 거의 점검되지 않은 채로"]
+          ],
+          ko: "80년을 사는 사람은 약 2만 9천 일을 사는데, 그 시간 속에 담긴 행동의 압도적 대다수는 대부분 수십 년 전에 설정된 뒤 거의 점검되지 않은 기본 설정대로 작동한다.",
+          tip: "과거분사구(packed into them, laid down...)가 각각 behaviour와 settings를 수식합니다."
+        },
+        key: {
+          chunks: [
+            ["The default is not a flaw", "기본 설정(자동화)은 결함이 아닙니다"],
+            ["in the human design.", "인간 설계에 있어서"],
+            ["It is arguably the central feature,", "그것은 분명 핵심 기능입니다,"],
+            ["the thing that makes", "~하게 만들어 주는 바로 그것"],
+            ["a complex life affordable at all.", "복잡한 삶을 애초에 감당 가능하게"]
+          ],
+          ko: "기본 설정(행동 자동화)은 인간 설계의 결함이 아니다. 그것은 복잡한 삶을 애초에 감당할 수 있게 만들어 주는 핵심 기능이다.",
+          tip: "not A but B 대조 구조와 5형식(makes + 목적어 + affordable)에 유의하세요."
+        },
+        topic: "행동 자동화(기본 설정)는 의식적 사고의 부담을 덜어 복잡한 삶과 중요한 문제에 집중하게 해 주므로 인간 설계의 결함이 아닌 핵심 기능이다.",
+        rubric: [
+          { label: "핵심 대상", desc: "행동 자동화(습관적 기본 설정)", keys: ["자동화", "기본", "설정", "습관", "행동"] },
+          { label: "작동 원리", desc: "의식적 사고의 인지적 부담 경감", keys: ["의식", "부담", "덜어", "에너지", "집중", "사고"] },
+          { label: "핵심 결론", desc: "결함이 아니라 복잡한 삶을 가능케 하는 핵심 기능", keys: ["결함", "핵심", "기능", "감당", "필수", "아니"] }
+        ]
+      },
+      {
+        id: 15,
+        category: "10월 모고 31~45",
+        title: "10월 모고 32번 (빈칸 추론 - 사법적 판단의 독립성)",
+        first: {
+          chunks: [
+            ["If we understand mass culture", "만약 우리가 대중문화를 이해한다면"],
+            ["as a weakening factor", "약화시키는 요인으로"],
+            ["of the cultural ties", "문화적 유대감을"],
+            ["that unite people to their traditions,", "사람들을 그들의 전통과 결속시키는,"],
+            ["mass culture weakens the intermediary institutions", "대중문화는 매개 기관들을 약화시킵니다"],
+            ["in society (e.g. the family or the school),", "사회 속의 (예를 들어 가족이나 학교 같은),"],
+            ["diminishing their role", "그들의 역할을 축소시키면서"],
+            ["and overlapping these institutions.", "그리고 이 기관들과 중첩되면서"]
+          ],
+          ko: "대중문화를 사람들과 전통을 잇는 문화적 유대를 약화시키는 요인으로 본다면, 대중문화는 사회의 매개 기관을 약화해 그 역할을 축소하고 대체한다.",
+          tip: "understand A as B와 연속 분사구문(diminishing..., overlapping...) 구조입니다."
+        },
+        key: {
+          chunks: [
+            ["In a democratic state of law,", "민주적 법치 국가에서,"],
+            ["the appropriate place", "적절한 장소는"],
+            ["to judge and make justice", "판단하고 정의를 실현할"],
+            ["is the court", "법원입니다"],
+            ["and in a way that is immune", "그리고 면역이 된(영향받지 않는) 방식으로"],
+            ["to popular pressure.", "대중의 압력에"]
+          ],
+          ko: "민주적 법치 국가에서 판단을 내리고 정의를 실현할 적절한 장소는 대중의 압력으로부터 자유로운 방식이 보장되는 법원이다.",
+          tip: "immune to(~에 면역이 된, 영향을 받지 않는)는 사법부 독립성의 핵심 표현입니다."
+        },
+        topic: "민주적 법치 국가에서 사법적 판단과 정의 실현은 SNS 여론재판이 아니라 대중의 압력으로부터 독립된 법원에서 이루어져야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "사법적 판단·정의 실현과 법원", keys: ["사법", "법원", "판단", "재판", "정의"] },
+          { label: "배제 대상", desc: "SNS·대중문화의 여론 압력 배제", keys: ["SNS", "여론", "대중", "압력", "소셜"] },
+          { label: "핵심 결론", desc: "대중 압력으로부터 독립된 법원에서 판단", keys: ["독립", "면역", "자유", "법치", "이루어"] }
+        ]
+      },
+      {
+        id: 16,
+        category: "10월 모고 31~45",
+        title: "10월 모고 33번 (빈칸 추론 - 가소성과 전 생애 발달)",
+        first: {
+          chunks: [
+            ["Human development is now increasingly understood", "인간 발달은 이제 점점 더 이해됩니다"],
+            ["as an ongoing, flexible, and evolving process", "지속적이고 유연하며 진화하는 과정으로"],
+            ["rather than a fixed sequence of stages.", "고정된 단계들의 연속이라기보다는"]
+          ],
+          ko: "인간 발달은 이제 고정된 단계의 연속이라기보다는 지속적이고 유연하며 진화하는 과정으로 점점 더 이해되고 있다.",
+          tip: "A rather than B(B라기보다는 A) 구조로 전통적 발달관과 현대적 발달관을 대조합니다."
+        },
+        key: {
+          chunks: [
+            ["At the core of this perspective", "이 관점의 핵심에는"],
+            ["lies", "놓여 있습니다"],
+            ["the concept of plasticity.", "가소성(plasticity)이라는 개념이"]
+          ],
+          ko: "이러한 관점의 핵심에는 가소성(plasticity)이라는 개념이 자리하고 있다.",
+          tip: "장소 부사구가 문두로 나오면서 동사(lies)와 주어가 도치되었습니다."
+        },
+        topic: "인간 발달은 어린 시절에 끝나는 고정된 단계가 아니라 가소성을 바탕으로 전 생애에 걸쳐 유연하게 변화하고 적응하는 지속적 과정이다.",
+        rubric: [
+          { label: "핵심 대상", desc: "인간 발달 과정", keys: ["인간", "발달", "성장"] },
+          { label: "핵심 개념", desc: "가소성(유연성) 및 고정 단계 부정", keys: ["가소성", "유연", "고정", "단계", "아니"] },
+          { label: "핵심 결론", desc: "전 생애에 걸친 지속적 변화와 적응", keys: ["전생애", "전 생애", "평생", "변화", "적응", "지속"] }
+        ]
+      },
+      {
+        id: 17,
+        category: "10월 모고 31~45",
+        title: "10월 모고 34번 (빈칸 추론 - 정보기술의 상호의존성과 취약성)",
+        first: {
+          chunks: [
+            ["Social media has altered", "소셜 미디어는 바꾸어 놓았습니다"],
+            ["business, politics, and friendships,", "비즈니스, 정치, 그리고 우정을,"],
+            ["making going viral", "바이럴(입소문)이 되는 것을 만들면서"],
+            ["a household term.", "누구나 다 아는 일상 용어로"]
+          ],
+          ko: "소셜 미디어는 비즈니스, 정치, 우정을 변화시켜 '바이럴이 되다'를 누구나 아는 일상 용어로 만들었다.",
+          tip: "분사구문 making + 목적어 + 목적격보어의 5형식 구조입니다."
+        },
+        key: {
+          chunks: [
+            ["Information technology creates", "정보기술은 만들어 냅니다"],
+            ["new vulnerabilities", "새로운 취약성들을"],
+            ["because interconnectedness", "상호 연결성이 ~하기 때문에"],
+            ["instantly spreads", "즉각적으로 확산시키기"],
+            ["the impact of small failures.", "작은 실패들의 파급력을"]
+          ],
+          ko: "정보기술은 상호 연결성으로 인해 작은 실패의 영향력이 즉각 확산되기 때문에 새로운 취약성을 만들어 낸다.",
+          tip: "vulnerabilities(취약성)와 interconnectedness(상호 연결성)의 인과관계가 핵심입니다."
+        },
+        topic: "정보기술로 시스템들이 서로 긴밀히 연결(상호의존)되면서 작은 실패의 파급력이 즉각 확산되어 큰 사고를 일으키는 새로운 취약성이 생긴다.",
+        rubric: [
+          { label: "핵심 대상", desc: "정보기술과 시스템의 상호 연결성", keys: ["정보기술", "기술", "연결", "상호", "의존", "시스템"] },
+          { label: "작동 원리", desc: "작은 실패·오류의 즉각적 확산", keys: ["작은", "실패", "오류", "확산", "파급", "전파"] },
+          { label: "핵심 결론", desc: "복잡한 사고와 새로운 취약성 유발", keys: ["취약", "사고", "위험", "문제", "유발"] }
+        ]
+      },
+      {
+        id: 18,
+        category: "10월 모고 31~45",
+        title: "10월 모고 35번 (무관한 문장 - 의학 발전과 감염병 극복)",
+        first: {
+          chunks: [
+            ["Scientific developments and technologies", "과학적 발전과 기술들은"],
+            ["in medical practice", "의료 행위에서의"],
+            ["have brought us", "우리에게 가져다주었습니다"],
+            ["enormous progress", "엄청난 진전을"],
+            ["in the treatment and prevention", "치료와 예방에 있어서"],
+            ["of infectious diseases.", "감염병의"]
+          ],
+          ko: "의료 분야의 과학적 발전과 기술은 감염병의 치료와 예방에 엄청난 진전을 가져다주었다.",
+          tip: "첫 문장이 곧 지문 전체의 주제문(Topic Sentence)입니다."
+        },
+        key: {
+          chunks: [
+            ["Vaccines developed in laboratories", "실험실에서 개발된 백신들은"],
+            ["have contributed enormously", "엄청나게 기여해 왔습니다"],
+            ["to the reduction of the burden", "부담을 줄이는 데"],
+            ["of bacterial and viral diseases", "박테리아 및 바이러스성 질병의"],
+            ["and have even led to", "그리고 심지어 이끌었습니다"],
+            ["the elimination of poxvirus.", "폭스바이러스의 박멸까지"]
+          ],
+          ko: "실험실에서 개발된 백신은 박테리아 및 바이러스성 질병의 부담을 줄이는 데 크게 기여했으며 심지어 폭스바이러스의 박멸까지 이끌었다.",
+          tip: "과거분사구(developed in laboratories)가 Vaccines를 수식합니다."
+        },
+        topic: "의학 분야의 과학적·기술적 발전과 백신 개발은 박테리아 및 바이러스성 감염병의 치료와 예방에 엄청난 진전을 가져왔다.",
+        rubric: [
+          { label: "핵심 수단", desc: "의학의 과학·기술 발전 및 백신", keys: ["의학", "의료", "과학", "기술", "백신", "발전"] },
+          { label: "적용 대상", desc: "박테리아·바이러스 등 감염병", keys: ["감염병", "전염병", "질병", "바이러스", "박테리아"] },
+          { label: "핵심 결론", desc: "치료·예방의 진전과 질병 부담 감소·박멸", keys: ["치료", "예방", "진전", "박멸", "감소", "극복"] }
+        ]
+      },
+      {
+        id: 19,
+        category: "10월 모고 31~45",
+        title: "10월 모고 36번 (글의 순서 - 사용성 테스트의 필요성)",
+        first: {
+          chunks: [
+            ["A simple truth", "단순한 진실은"],
+            ["that designers must embrace", "디자이너들이 반드시 받아들여야 하는"],
+            ["in order to create", "만들어 내기 위해"],
+            ["more effective products and experiences", "더 효과적인 제품과 경험을"],
+            ["is the fact", "~라는 사실입니다"],
+            ["that we are not the user.", "우리가 사용자가 아니라는"]
+          ],
+          ko: "디자이너가 더 효과적인 제품과 경험을 만들기 위해 반드시 받아들여야 할 단순한 진실은 바로 '우리가 사용자가 아니다'라는 사실이다.",
+          tip: "첫 번째 that은 목적격 관계대명사, 두 번째 that은 동격 접속사입니다."
+        },
+        key: {
+          chunks: [
+            ["The best user interfaces are those", "최고의 사용자 인터페이스는 ~한 것들입니다"],
+            ["that have been shaped", "형성되어 온"],
+            ["by observations of real users", "실제 사용자들에 대한 관찰과"],
+            ["and their interactions with them.", "그들과의 상호작용에 의해"]
+          ],
+          ko: "최고의 사용자 인터페이스는 실제 사용자들과 그들의 상호작용에 대한 관찰을 통해 형성된 인터페이스이다.",
+          tip: "those는 user interfaces를 가리키며 현재완료 수동태가 쓰였습니다."
+        },
+        topic: "디자이너는 자신이 사용자가 아니므로 자신의 제품을 객관적으로 보기 어려워 실제 사용자의 상호작용을 관찰하는 사용성 테스트를 통해 개선해야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "디자이너와 실제 사용자의 차이", keys: ["디자이너", "사용자", "제품", "인터페이스"] },
+          { label: "필수 방법", desc: "실제 사용자 관찰 및 사용성 테스트", keys: ["관찰", "사용성", "테스트", "상호작용", "객관"] },
+          { label: "핵심 결론", desc: "효과적인 제품·인터페이스 개선", keys: ["개선", "효과", "형성", "발전", "만들"] }
+        ]
+      },
+      {
+        id: 20,
+        category: "10월 모고 31~45",
+        title: "10월 모고 37번 (글의 순서 - 인지적 재평가와 회복 탄력성)",
+        first: {
+          chunks: [
+            ["Reappraisal—changing the way one thinks", "재평가—사람이 생각하는 방식을 바꾸는 것은"],
+            ["about emotional situations—", "감정적인 상황에 대해—"],
+            ["might present", "제시할지도 모릅니다"],
+            ["a particularly effective avenue", "특히 효과적인 경로(방법)를"],
+            ["to regulating emotions", "감정을 조절하는 데 있어"],
+            ["because it transforms emotions at their root.", "그것이 감정을 근원에서부터 변화시키기 때문에"]
+          ],
+          ko: "감정적 상황에 대해 생각하는 방식을 바꾸는 '재평가'는 감정을 근원에서부터 변화시키기 때문에 감정을 조절하는 특히 효과적인 방법이 될 수 있다.",
+          tip: "동격 대시(—)로 Reappraisal의 정의를 설명합니다."
+        },
+        key: {
+          chunks: [
+            ["When repeated over time,", "시간이 지나면서 반복될 때,"],
+            ["these short-term emotional consequences", "이러한 단기적인 감정적 결과들은"],
+            ["of reappraisal", "재평가의"],
+            ["might accumulate", "축적되어"],
+            ["to shape people's psychological health.", "사람들의 심리적 건강을 형성할 수 있습니다."],
+            ["Thereby, reappraisal might be", "그로써 재평가는 ~가 될 수 있습니다"],
+            ["a key to resilience.", "회복 탄력성의 열쇠"]
+          ],
+          ko: "시간이 지나며 반복될 때, 재평가의 단기적 감정 결과들이 축적되어 사람들의 심리적 건강을 형성하고 회복 탄력성의 열쇠가 될 수 있다.",
+          tip: "분사구문(When repeated)과 결과의 to부정사(accumulate to shape)를 확인하세요."
+        },
+        topic: "감정적 상황에 대한 해석 방식을 바꾸는 인지적 재평가를 반복하면 감정을 조절하고 심리적 건강과 회복 탄력성을 기를 수 있다.",
+        rubric: [
+          { label: "핵심 개념", desc: "인지적 재평가(상황 해석 방식 전환)", keys: ["재평가", "해석", "생각", "관점", "인지"] },
+          { label: "작동 원리", desc: "근원적 감정 조절 및 반복적 축적", keys: ["감정", "조절", "반복", "축적", "변화"] },
+          { label: "핵심 결론", desc: "심리적 건강 및 회복 탄력성 향상", keys: ["회복", "탄력성", "심리", "건강", "기여"] }
+        ]
+      },
+      {
+        id: 21,
+        category: "10월 모고 31~45",
+        title: "10월 모고 38번 (문장 삽입 - 사용 목적에 따른 수질 기준)",
+        first: {
+          chunks: [
+            ["When we say that water is 'clean,'", "우리가 물이 '깨끗하다'고 말할 때,"],
+            ["we don't just mean", "우리는 단지 의미하는 것이 아닙니다"],
+            ["that it looks like a glass of water.", "그것이 한 잔의 맑은 물처럼 보인다는 것을"]
+          ],
+          ko: "우리가 물이 '깨끗하다'고 말할 때, 그것은 단순히 겉보기에 맑은 물 한 잔처럼 보인다는 뜻만을 의미하지 않는다.",
+          tip: "통념(겉모습으로 판단하는 깨끗함)을 부정하며 도입합니다."
+        },
+        key: {
+          chunks: [
+            ["This is why", "이것이 바로 ~한 이유입니다"],
+            ["groups set different 'safety limits'", "집단들이 서로 다른 '안전 한계(기준)'를 설정하는"],
+            ["for the water", "물에 대해"],
+            ["dependent on how it will be utilized.", "그것이 어떻게 활용될지에 따라"]
+          ],
+          ko: "이것이 바로 집단들이 물이 어떻게 활용될지에 따라 물에 대해 서로 다른 '안전 기준'을 설정하는 이유이다.",
+          tip: "dependent on(~에 따라) + 간접의문문 구조입니다."
+        },
+        topic: "물의 청결과 안전 기준은 겉보기의 맑음만으로 판단할 수 없으며, 식수·수영 등 물의 구체적인 사용 목적에 따라 서로 다르게 설정되어야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "물의 청결·수질 안전 기준", keys: ["물", "수질", "청결", "깨끗", "안전", "기준"] },
+          { label: "판단 조건", desc: "외관(겉모습)이 아닌 사용·활용 목적에 따름", keys: ["목적", "활용", "사용", "외관", "겉모습", "용도"] },
+          { label: "핵심 결론", desc: "목적별로 서로 다른 안전 한계 설정", keys: ["다르", "설정", "한계", "구분", "맞추"] }
+        ]
+      },
+      {
+        id: 22,
+        category: "10월 모고 31~45",
+        title: "10월 모고 39번 (문장 삽입 - 사회사학자의 비판적 사료 읽기)",
+        first: {
+          chunks: [
+            ["Like all historians,", "모든 역사가들과 마찬가지로,"],
+            ["social historians draw from", "사회사학자들은 자료를 끌어옵니다"],
+            ["a variety of primary sources.", "다양한 1차 사료들로부터"]
+          ],
+          ko: "모든 역사가와 마찬가지로 사회사학자들도 다양한 1차 사료에서 자료를 끌어온다.",
+          tip: "draw from(~로부터 자료를 끌어오다)으로 연구의 출발점을 제시합니다."
+        },
+        key: {
+          chunks: [
+            ["Yet rather than simply take", "하지만 단순히 받아들이기보다는"],
+            ["such sources at face value,", "그러한 사료들을 액면 그대로,"],
+            ["they read them 'against the grain'.", "그들은 그것들을 '결을 거슬러(비판적으로 뒤집어)' 읽습니다"]
+          ],
+          ko: "하지만 그러한 사료를 단순히 액면 그대로 받아들이기보다는, 그들은 사료를 '결을 거슬러(비판적으로 뒤집어)' 읽는다.",
+          tip: "at face value와 read against the grain의 대비가 핵심입니다."
+        },
+        topic: "사회사학자들은 권력층·엘리트 중심으로 기록된 1차 사료를 액면 그대로 믿지 않고 결을 거슬러 비판적으로 읽어 일반인의 흔적을 찾아내야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "사회사학자와 엘리트 중심의 1차 사료", keys: ["사회사학자", "역사가", "사료", "기록", "엘리트", "권력"] },
+          { label: "탐구 방법", desc: "액면 그대로 수용하지 않고 결을 거슬러 비판적 읽기", keys: ["비판", "거슬러", "뒤집", "액면", "해석", "읽"] },
+          { label: "핵심 목적", desc: "소외된 일반 대중·평민의 삶과 흔적 복원", keys: ["일반", "대중", "평민", "흔적", "찾", "드러내"] }
+        ]
+      },
+      {
+        id: 23,
+        category: "10월 모고 31~45",
+        title: "10월 모고 40번 (요약문 완성 - 돌고래의 반향 정위 병렬 처리)",
+        first: {
+          chunks: [
+            ["Dolphins' brains have evolved", "돌고래의 뇌는 진화시켜 왔습니다"],
+            ["specialized areas", "특화된 영역들을"],
+            ["dedicated to echolocation,", "반향 정위(초음파 탐지)에 전념하는,"],
+            ["allowing them to process", "그들이 처리할 수 있게 해 주면서"],
+            ["acoustic information", "음향 정보를"],
+            ["more quickly and with less energy.", "더 빠르게 그리고 더 적은 에너지로"]
+          ],
+          ko: "돌고래의 뇌는 반향 정위에 특화된 영역을 진화시켜 왔으며, 이를 통해 음향 정보를 더 빠르고 적은 에너지로 처리할 수 있다.",
+          tip: "과거분사구(dedicated to ~)와 분사구문(allowing...)이 연결된 구조입니다."
+        },
+        key: {
+          chunks: [
+            ["This parallel processing reduces", "이러한 병렬 처리는 줄여 줍니다"],
+            ["the cognitive load", "인지적 부담을"],
+            ["associated with echolocation,", "반향 정위와 관련된,"],
+            ["allowing dolphins to react quickly", "돌고래가 빠르게 반응하도록 해 주면서"],
+            ["to changes in their environment.", "자신들의 환경 변화에"]
+          ],
+          ko: "이러한 병렬 처리는 반향 정위와 관련된 인지적 부담을 줄여 주어, 돌고래가 환경 변화에 신속하게 반응할 수 있게 한다.",
+          tip: "parallel processing(병렬 처리)과 reduces the cognitive load가 핵심입니다."
+        },
+        topic: "돌고래는 반향 정위 음향 신호를 뇌의 특화된 여러 영역에서 동시에 병렬 처리함으로써 인지적 부담을 줄이고 환경 변화에 빠르게 반응한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "돌고래 뇌의 반향 정위(초음파) 처리", keys: ["돌고래", "반향", "정위", "초음파", "음향", "뇌"] },
+          { label: "작동 메커니즘", desc: "특화 영역에서의 동시 병렬 처리", keys: ["병렬", "동시", "특화", "영역", "처리"] },
+          { label: "핵심 효과", desc: "인지적 부담 감소 및 환경 변화 신속 대응", keys: ["인지", "부담", "줄", "감소", "빠르", "신속", "반응"] }
+        ]
+      },
+      {
+        id: 24,
+        category: "10월 모고 31~45",
+        title: "10월 모고 41~42번 (장문 독해 - 무료함의 재발견)",
+        first: {
+          chunks: [
+            ["It is crucial to recognize", "인식하는 것이 중요합니다"],
+            ["that boredom can give rise to", "무료함이 ~을 유발할 수 있다는 것을"],
+            ["harmful emotions", "해로운 감정들을"],
+            ["such as depression, despair, and irritation", "우울, 절망, 짜증과 같은"],
+            ["if not adequately addressed.", "적절히 다루어지지 않는다면"]
+          ],
+          ko: "무료함이 적절히 다루어지지 않으면 우울, 절망, 짜증과 같은 해로운 감정을 유발할 수 있다는 점을 인식하는 것이 중요하다.",
+          tip: "give rise to(~을 일으키다)와 분사구문(if not adequately addressed)을 확인하세요."
+        },
+        key: {
+          chunks: [
+            ["Rather than viewing boredom", "무료함을 바라보기보다는"],
+            ["as unproductive,", "비생산적인 것으로,"],
+            ["it should be regarded as an opportunity", "그것은 하나의 기회로 여겨져야 합니다"],
+            ["for personal development", "개인적 발전과"],
+            ["and constructive contemplation.", "건설적인 사색을 위한"]
+          ],
+          ko: "무료함을 비생산적인 것으로 보기보다는, 개인적 성장과 건설적인 성찰을 위한 기회로 여겨야 한다.",
+          tip: "view A as B와 수동태 be regarded as B가 대조적으로 쓰였습니다."
+        },
+        topic: "무료함은 방치하면 우울이나 짜증 같은 해로운 감정을 낳지만, 비생산적인 시간으로만 보지 않고 자기성찰과 개인적 성장의 기회로 활용해야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "무료함(지루함)의 양면성", keys: ["무료", "지루", "감정", "우울"] },
+          { label: "관점 전환", desc: "비생산적 상태가 아닌 건설적 사색의 계기", keys: ["성찰", "사색", "비생산", "바라보", "다루"] },
+          { label: "핵심 결론", desc: "개인적 발전과 성장의 기회로 삼아야 함", keys: ["성장", "발전", "기회", "활용", "긍정"] }
+        ]
+      },
+      {
+        id: 25,
+        category: "10월 모고 31~45",
+        title: "10월 모고 43~45번 (장문 서사 - 비교에서 벗어난 앤의 바이올린)",
+        first: {
+          chunks: [
+            ["The violin had always been Ann's thing", "바이올린은 항상 앤만의 것이었습니다"],
+            ["since she was seven.", "그녀가 일곱 살이었을 때부터."],
+            ["Her teacher Mrs. Jones always said", "그녀의 선생님 존스 부인은 항상 말씀하셨습니다"],
+            ["she had natural talent.", "그녀가 타고난 재능이 있다고"]
+          ],
+          ko: "일곱 살 때부터 바이올린은 늘 앤만의 특별한 것이었다. 존스 선생님은 항상 앤에게 타고난 재능이 있다고 말씀하셨다.",
+          tip: "대과거(had always been)로 오랜 시간 이어져 온 앤의 바이올린 애정을 보여줍니다."
+        },
+        key: {
+          chunks: [
+            ["Comparison steals your joy", "비교는 당신의 기쁨과"],
+            ["and unique voice.", "고유한 목소리를 빼앗아 갑니다."],
+            ["Stop looking at her journey", "그녀의 여정을 바라보는 것을 멈추고"],
+            ["and focus on your own.", "너 자신의 여정에 집중하렴"]
+          ],
+          ko: "비교는 너의 기쁨과 고유한 목소리를 앗아간다. 다른 사람의 여정을 바라보는 것을 멈추고 너 자신의 길에 집중하렴.",
+          tip: "stop + 동명사와 명령문 병렬(Stop ~ and focus ~)이 교훈을 전달합니다."
+        },
+        topic: "천재 전학생 클로이와의 비교 때문에 바이올린의 기쁨을 잃었던 앤이 타인과의 비교를 멈추고 자신의 길에 집중함으로써 음악의 즐거움을 되찾았다.",
+        rubric: [
+          { label: "핵심 인물/갈등", desc: "앤의 바이올린 연주와 타인(클로이)과의 비교", keys: ["앤", "바이올린", "비교", "클로이", "전학생"] },
+          { label: "행동 전환", desc: "남과의 비교를 멈추고 자신의 여정에 집중", keys: ["자신", "집중", "멈추", "고유", "여정", "길"] },
+          { label: "핵심 교훈", desc: "빼앗겼던 음악의 기쁨과 즐거움 회복", keys: ["기쁨", "즐거움", "음악", "행복", "되찾", "회복"] }
+        ]
+      },
+
+      // [수특L 테스트편: 15지문 (1, 8, 10, 11, 15, 18~21, 26~28 제외)]
+      {
+        id: 26,
+        category: "수특L 테스트편",
+        title: "수특L TEST 02 (오디션 탈락 뒤 찾아온 앨범 듀엣 제안)",
+        first: {
+          chunks: [
+            ["I was cleaning the house", "나는 집을 청소하고 있었습니다"],
+            ["when the phone rang.", "전화벨이 울렸을 때."],
+            ["I answered", "나는 전화를 받았습니다"],
+            ["with trembling hands.", "떨리는 손으로"]
+          ],
+          ko: "전화벨이 울렸을 때 나는 집을 청소하고 있었다. 나는 떨리는 손으로 전화를 받았다.",
+          tip: "with trembling hands는 오디션 탈락 직후 화자의 위축된 심리를 보여줍니다."
+        },
+        key: {
+          chunks: [
+            ["My heart pounded,", "내 심장이 쿵쾅거렸고,"],
+            ["and I put my hand over my mouth", "나는 입을 손으로 막았습니다"],
+            ["to keep from shouting.", "소리 지르는 것을 참기 위해"]
+          ],
+          ko: "심장이 쿵쾅거렸고, 나는 환호성을 지르지 않으려고 손으로 입을 막았다.",
+          tip: "keep from -ing(~하는 것을 참다)로 극적인 환희를 드러냅니다."
+        },
+        topic: "오디션 탈락으로 낙담했던 Matthew가 성공한 가수가 된 옛 친구 Angela로부터 새 앨범 듀엣 참여 제안을 받고 큰 기쁨을 느낀다.",
+        rubric: [
+          { label: "초기 상황", desc: "오디션 탈락으로 낙담한 화자", keys: ["오디션", "탈락", "낙담", "실망", "Matthew"] },
+          { label: "전환 사건", desc: "옛 친구 가수 Angela의 앨범 듀엣 제안 전화", keys: ["듀엣", "앨범", "제안", "친구", "전화", "Angela"] },
+          { label: "핵심 심경", desc: "환호성과 벅찬 기쁨·환희", keys: ["기쁨", "환희", "설렘", "행복", "감사", "벅찬"] }
+        ]
+      },
+      {
+        id: 27,
+        category: "수특L 테스트편",
+        title: "수특L TEST 03 (진정한 성공: 타인의 복사본이 아닌 나 자신이 되는 것)",
+        first: {
+          chunks: [
+            ["Failure comes through you, not to you,", "실패는 당신에게 다가오는 것이 아니라 당신을 통해 오는 것입니다,"],
+            ["because success does not depend on", "성공은 ~에 달려 있지 않기 때문에"],
+            ["imitating the success of others.", "다른 사람들의 성공을 모방하는 것에"]
+          ],
+          ko: "성공은 타인의 성공을 모방하는 데 달려 있지 않기 때문에, 실패는 외부에서 닥치는 것이 아니라 당신 자신을 통해 비롯된다.",
+          tip: "through you vs. to you의 전치사 대비로 내면의 주체성을 강조합니다."
+        },
+        key: {
+          chunks: [
+            ["So your success must come from", "그러므로 당신의 성공은 ~로부터 나와야 합니다"],
+            ["being the real thing, the real you.", "진짜배기, 즉 진정한 당신 자신이 되는 것."],
+            ["It must come from finding", "그것은 찾는 것에서 나와야 합니다"],
+            ["that which is successful in you", "당신 안에서 성공할 수 있는 바로 그것을"],
+            ["and following your own path.", "그리고 당신만의 길을 따르는 것에서"]
+          ],
+          ko: "그러므로 당신의 성공은 진짜배기, 즉 진정한 당신 자신이 되는 것과 내면의 성공 요소를 찾아 자신만의 길을 걷는 데서 나와야 한다.",
+          tip: "that which(= what) 관계사 구문과 동명사 병렬 구조를 확인하세요."
+        },
+        topic: "타인의 성공을 모방하는 것은 실체 없는 복사본이 되는 것이므로 진정한 성공을 위해서는 자기 안의 본질을 발견하고 자신만의 길을 걸어야 한다.",
+        rubric: [
+          { label: "부정 대상", desc: "타인의 성공 모방·복사본 경계", keys: ["모방", "흉내", "복사", "타인", "남"] },
+          { label: "핵심 조건", desc: "진정한 나 자신의 내면 본질 발견", keys: ["자신", "진짜", "본질", "내면", "발견"] },
+          { label: "핵심 결론", desc: "자신만의 고유한 길을 걸어 진정한 성공 달성", keys: ["성공", "길", "고유", "따르", "나만의"] }
+        ]
+      },
+      {
+        id: 28,
+        category: "수특L 테스트편",
+        title: "수특L TEST 04 (강한 처벌보다 기다림의 중요성)",
+        first: {
+          chunks: [
+            ["Many of the parents", "많은 부모들은"],
+            ["we work with", "우리가 함께 일하는(상담하는)"],
+            ["say things like,", "다음과 같은 말들을 합니다,"],
+            ["'I've tried everything.'", "'저는 모든 방법을 다 해봤어요.'"]
+          ],
+          ko: "우리가 상담하는 많은 부모는 '저는 모든 방법을 다 해봤어요'와 같은 말을 한다.",
+          tip: "목적격 관계대명사가 생략된 the parents we work with가 주어입니다."
+        },
+        key: {
+          chunks: [
+            ["So if they don't seem to learn", "그러므로 만약 그들(아이들)이 배우지 못하는 것처럼 보인다면"],
+            ["after a mild consequence,", "가벼운 결과(훈육)를 겪은 후에도,"],
+            ["give them time.", "그들에게 시간을 주십시오"]
+          ],
+          ko: "그러므로 가벼운 훈육 조치 후에도 아이가 배우지 못하는 것처럼 보인다면, 처벌을 키우지 말고 아이에게 시간을 주라.",
+          tip: "결론 접속사 So 뒤의 명령문 'give them time'이 핵심 주장입니다."
+        },
+        topic: "아이가 반복해서 잘못하더라도 강한 처벌을 늘리기보다 충분한 시간을 주고 인내와 신뢰로 스스로 경험에서 배우도록 기다려야 한다.",
+        rubric: [
+          { label: "핵심 상황", desc: "아이의 반복된 잘못과 부모의 훈육", keys: ["아이", "자녀", "부모", "훈육", "잘못", "실수"] },
+          { label: "대조 태도", desc: "강한 처벌 증가 대신 인내·신뢰로 기다림", keys: ["처벌", "기다림", "시간", "인내", "신뢰", "벌"] },
+          { label: "핵심 결론", desc: "아이 스스로 경험을 통해 배우도록 함", keys: ["스스로", "경험", "배우", "성장", "효과"] }
+        ]
+      },
+      {
+        id: 29,
+        category: "수특L 테스트편",
+        title: "수특L TEST 05 (개인적 경험이 만드는 시각적 편향과 극복 방법)",
+        first: {
+          chunks: [
+            ["We are all biased", "우리는 모두 편향되어 있습니다"],
+            ["by our personal history.", "우리의 개인적인 경험(이력)에 의해"]
+          ],
+          ko: "우리는 모두 각자의 개인적 경험에 의해 편향되어 있다.",
+          tip: "수동태 be biased by(~에 의해 편향되다)로 인간 인지의 한계를 선언합니다."
+        },
+        key: {
+          chunks: [
+            ["Start with the assumption", "가정에서 시작하십시오"],
+            ["that everyone is innocently out of touch", "모든 사람이 악의 없이 현실을 잘 모르고 있다는,"],
+            ["and you'll be more likely to explore", "그러면 당신은 탐구할 가능성이 더 높아질 것입니다"],
+            ["what's going on", "무슨 일이 일어나고 있는지를"],
+            ["through multiple points of view,", "여러 다양한 관점들을 통해서,"],
+            ["instead of cramming what's going on", "일어나고 있는 일을 억지로 욱여넣는 대신에"],
+            ["into the framework of your own experiences.", "당신 자신의 경험이라는 틀 속에"]
+          ],
+          ko: "모든 사람이 악의 없이 상황을 잘 모르고 있다는 가정에서 출발하라. 그러면 상황을 자신의 경험 틀 속에 억지로 끼워 맞추는 대신 다양한 관점을 통해 탐구할 가능성이 높아질 것이다.",
+          tip: "'명령문, and + 주어 + will ~' 구문과 동격 접속사 that을 파악하세요."
+        },
+        topic: "개인의 과거 경험이 세상을 바라보는 편향된 틀(프리즘)을 만들므로 자신의 경험 틀에만 가두지 말고 다양한 관점을 통해 타인과 상황을 이해해야 한다.",
+        rubric: [
+          { label: "원인/문제", desc: "개인적 경험이 만드는 편향된 시각·틀", keys: ["경험", "편향", "편견", "프리즘", "틀", "시각"] },
+          { label: "해결 방법", desc: "자기 틀에 욱여넣지 않고 다양한 관점 수용", keys: ["다양", "관점", "타인", "탐구", "열린"] },
+          { label: "핵심 결론", desc: "상황과 타인을 정확하고 폭넓게 이해", keys: ["이해", "극복", "객관", "바라보"] }
+        ]
+      },
+      {
+        id: 30,
+        category: "수특L 테스트편",
+        title: "수특L TEST 06 (강한 의견보다 중요한 사실에 근거한 주장의 힘)",
+        first: {
+          chunks: [
+            ["There is no problem", "아무런 문제가 없습니다"],
+            ["with people having strong opinions.", "사람들이 강한 의견을 가지는 것에는"]
+          ],
+          ko: "사람들이 강한 의견을 갖는 것 자체에는 아무런 문제가 없다.",
+          tip: "동명사의 의미상 주어 people이 앞에 놓인 'with people having ~' 구조입니다."
+        },
+        key: {
+          chunks: [
+            ["However, people's opinions", "그러나 사람들의 의견은"],
+            ["should always be fact-based.", "항상 사실에 기반을 두어야 합니다"]
+          ],
+          ko: "하지만 사람들의 의견은 언제나 사실에 기반을 두어야 한다.",
+          tip: "역접 연결어 However와 당위 조동사 should가 결합한 명확한 요지문입니다."
+        },
+        topic: "강한 의견을 주장하는 것 자체는 문제가 없지만 단순한 열정이나 설득력이 아니라 반드시 객관적 사실과 근거에 기반하여 주장을 뒷받침해야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "사람들의 강한 의견과 주장", keys: ["의견", "주장", "생각", "열정"] },
+          { label: "필수 조건", desc: "객관적 사실(팩트)과 증거에 기반함", keys: ["사실", "팩트", "근거", "증거", "기반", "객관"] },
+          { label: "핵심 결론", desc: "타당하고 설득력 있는 주장 뒷받침", keys: ["설득", "뒷받침", "중요", "필수", "토대"] }
+        ]
+      },
+      {
+        id: 31,
+        category: "수특L 테스트편",
+        title: "수특L TEST 07 (혁신을 쫓지 말고 일상으로 내재화하라)",
+        first: {
+          chunks: [
+            ["If the history of innovations", "만약 혁신의 역사가"],
+            ["has taught us anything,", "우리에게 무언가를 가르쳐 주었다면,"],
+            ["it is that the search for the big breakthrough", "그것은 거대한 돌파구를 찾는 일이 ~라는 것입니다"],
+            ["is unlikely to result in one.", "돌파구(one)로 이어질 가능성이 낮다는 것"]
+          ],
+          ko: "혁신의 역사가 우리에게 가르쳐 준 것이 있다면, 그것은 거대한 돌파구를 찾아 헤매는 것이 실제로 돌파구로 이어질 가능성은 낮다는 점이다.",
+          tip: "one은 앞의 단수명사 the big breakthrough를 받는 부정대명사입니다."
+        },
+        key: {
+          chunks: [
+            ["If you stop chasing it", "만약 당신이 그것(혁신)을 쫓는 것을 멈추고"],
+            ["and simply make it a part of yourself,", "단순히 그것을 당신 자신의 일부, 즉"],
+            ["a part of your organization,", "당신 조직의 일부로 만든다면,"],
+            ["it will always be there.", "그것은 항상 그곳에 있을 것입니다"]
+          ],
+          ko: "혁신을 뒤쫓는 것을 멈추고 단순히 그것을 당신 자신과 조직의 일부로 만든다면, 혁신은 언제나 그 자리에 함께할 것이다.",
+          tip: "stop + 동명사와 5형식(make + it + a part of ~) 구조입니다."
+        },
+        topic: "진정한 혁신은 거대한 돌파구를 억지로 뒤쫓을 때가 아니라 고양이 꼬리처럼 혁신을 자신과 조직의 일부로 받아들여 일상화할 때 자연스럽게 이루어진다.",
+        rubric: [
+          { label: "핵심 대상", desc: "혁신(거대한 돌파구 추구 경계)", keys: ["혁신", "돌파구", "고양이", "꼬리"] },
+          { label: "행동 전환", desc: "억지로 뒤쫓지 않고 자신·조직의 일부로 내재화", keys: ["일부", "일상", "조직", "받아들", "내재", "쫓"] },
+          { label: "핵심 결론", desc: "언제나 함께하며 자연스럽게 실현되는 혁신", keys: ["항상", "자연", "함께", "이루", "존재"] }
+        ]
+      },
+      {
+        id: 32,
+        category: "수특L 테스트편",
+        title: "수특L TEST 09 (Vilfredo Pareto의 생애)",
+        first: {
+          chunks: [
+            ["Born in France in 1848", "1848년 프랑스에서 태어나"],
+            ["to an Italian father and a French mother,", "이탈리아인 아버지와 프랑스인 어머니 사이에서,"],
+            ["Vilfredo Pareto moved to Italy", "Vilfredo Pareto는 이탈리아로 이주했습니다"],
+            ["at the age of four.", "네 살의 나이에"]
+          ],
+          ko: "1848년 프랑스에서 이탈리아인 아버지와 프랑스인 어머니 사이에서 태어난 Vilfredo Pareto는 네 살 때 이탈리아로 이주했다.",
+          tip: "분사구문(Born in France...)으로 주절의 주어 출생 배경을 소개합니다."
+        },
+        key: {
+          chunks: [
+            ["There, at age 45,", "그곳(로잔 대학)에서 45세의 나이에,"],
+            ["he made major contributions,", "그는 주요한 학문적 공헌을 했습니다,"],
+            ["including theories on income distribution.", "소득 분배에 관한 이론들을 포함하여"]
+          ],
+          ko: "그곳에서 45세에 그는 소득 분배에 관한 이론을 비롯한 주요한 학문적 업적을 남겼다.",
+          tip: "make contributions(공헌하다)와 전치사 including을 확인하세요."
+        },
+        topic: "공학 박사와 기업 임원을 거쳐 스위스 로잔 대학 교수로서 소득 분배 이론 등 다방면의 경제학·사회학적 업적을 남긴 Vilfredo Pareto의 생애.",
+        rubric: [
+          { label: "핵심 인물", desc: "경제·사회학자 Vilfredo Pareto의 생애", keys: ["Pareto", "파레토", "생애", "일대기", "교수"] },
+          { label: "경력 과정", desc: "공학·기업 임원을 거쳐 대학 교수 활동", keys: ["공학", "기업", "로잔", "대학", "이탈리아", "스위스"] },
+          { label: "핵심 업적", desc: "소득 분배 이론 등 학문적 공헌", keys: ["소득", "분배", "이론", "공헌", "업적", "경제"] }
+        ]
+      },
+      {
+        id: 33,
+        category: "수특L 테스트편",
+        title: "수특L TEST 12 (빛과 시각: 세상을 인지하는 가장 강력한 수단)",
+        first: {
+          chunks: [
+            ["Light is the primary means", "빛은 주된 수단입니다"],
+            ["through which we engage with", "우리가 ~와 관계 맺고 인지하는"],
+            ["our surroundings.", "우리의 주변 환경을"]
+          ],
+          ko: "빛은 우리가 주변 환경과 관계 맺고 세상을 인지하는 주된 수단이다.",
+          tip: "means는 단·복수 동형 명사로 여기서는 단수로 쓰였습니다."
+        },
+        key: {
+          chunks: [
+            ["But light and vision create", "하지만 빛과 시각은 만들어 냅니다"],
+            ["an internal world of distances and depth,", "거리와 깊이의 내면 세계,"],
+            ["of colors and contrasts,", "색채와 대비의 세계,"],
+            ["of volumes and textures", "그리고 부피와 질감의 세계를"],
+            ["that the majority of us inhabit.", "우리 대다수가 살아가는"]
+          ],
+          ko: "하지만 빛과 시각은 우리 대다수가 살아가는 거리와 깊이, 색채와 대비, 부피와 질감으로 이루어진 내면의 세계를 창조한다.",
+          tip: "역접 But 뒤에 of 명사구가 세 번 병렬 나열되며 시각의 정보력을 강조합니다."
+        },
+        topic: "청각·후각 등 다른 감각들은 세상을 파악하는 데 한계가 있지만, 빛과 시각은 거리·깊이·색채·질감을 통합해 주변 세계를 인지하게 해주는 가장 강력한 수단이다.",
+        rubric: [
+          { label: "핵심 대상", desc: "빛과 시각(다른 감각과 대비)", keys: ["빛", "시각", "눈", "감각"] },
+          { label: "작동 원리", desc: "거리·깊이·색채·부피·질감 정보 통합", keys: ["거리", "깊이", "색채", "색", "질감", "부피", "한계"] },
+          { label: "핵심 결론", desc: "주변 환경과 세상을 인지하는 가장 강력한 주된 수단", keys: ["세상", "환경", "인지", "인식", "수단", "세계"] }
+        ]
+      },
+      {
+        id: 34,
+        category: "수특L 테스트편",
+        title: "수특L TEST 13 (과거로부터 배우되 과거에 살지 마라)",
+        first: {
+          chunks: [
+            ["Culture has roots", "문화는 뿌리를 두고 있습니다"],
+            ["in the past.", "과거에"]
+          ],
+          ko: "문화는 과거에 뿌리를 두고 있다.",
+          tip: "조직이나 집단의 문화가 과거의 경험에서 비롯된다는 전제를 명쾌하게 제시합니다."
+        },
+        key: {
+          chunks: [
+            ["The wise leader will always leverage", "현명한 리더는 항상 활용할 것입니다"],
+            ["insights from the past", "과거로부터 얻은 통찰력을"],
+            ["while creating a better tomorrow.", "더 나은 내일을 만들어 가는 동시에"]
+          ],
+          ko: "현명한 리더는 더 나은 내일을 만들어 가는 동시에 언제나 과거로부터 얻은 통찰력을 지렛대 삼아 활용할 것이다.",
+          tip: "leverage(지렛대 삼아 활용하다)와 while + 분사구문 구조를 확인하세요."
+        },
+        topic: "조직 문화는 과거에 뿌리를 두고 있으므로 현명한 리더는 과거에 갇혀 살지 않되 과거로부터 얻은 통찰력을 활용해 더 나은 미래를 창조해야 한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "과거에 뿌리를 둔 조직 문화와 리더", keys: ["과거", "문화", "리더", "지도자", "조직"] },
+          { label: "균형 조건", desc: "과거에 갇히지 않고 통찰력만 지렛대로 활용", keys: ["통찰", "교훈", "활용", "갇히", "지렛대", "배우"] },
+          { label: "핵심 결론", desc: "더 나은 내일(미래)을 창조해야 함", keys: ["미래", "내일", "창조", "발전", "나은"] }
+        ]
+      },
+      {
+        id: 35,
+        category: "수특L 테스트편",
+        title: "수특L TEST 14 (등장인물 구축: 관찰에서 발견으로 나아가는 점진적 과정)",
+        first: {
+          chunks: [
+            ["If you have ever wanted to write fiction,", "만약 당신이 소설을 쓰고 싶었던 적이 있다면,"],
+            ["chances are that", "아마도 ~일 것입니다"],
+            ["you love to observe people", "당신이 사람들을 관찰하는 것을 좋아하고"],
+            ["and try to figure out", "알아내려고 노력한다는 것"],
+            ["what makes them tick.", "무엇이 그들을 움직이게(행동하게) 만드는지를"]
+          ],
+          ko: "만약 당신이 소설을 써 보고 싶었던 적이 있다면, 아마도 사람들을 관찰하고 무엇이 그들을 움직이게 만드는지 파악하는 것을 좋아할 것이다.",
+          tip: "chances are that ~ (아마 ~일 것이다)와 make someone tick 관용구입니다."
+        },
+        key: {
+          chunks: [
+            ["Building characters is", "등장인물을 구축하는 것은 ~입니다"],
+            ["a gradual process.", "점진적인 과정"]
+          ],
+          ko: "등장인물을 구축하는 것은 점진적인 과정이다.",
+          tip: "동명사 주어(Building characters) + 단수동사(is)의 핵심 주제문입니다."
+        },
+        topic: "소설 속 등장인물을 구축하는 작업은 현실 사람들에 대한 세심한 관찰을 바탕으로 이미 존재하는 인물을 서서히 발견하고 구체화해 가는 점진적인 과정이다.",
+        rubric: [
+          { label: "핵심 대상", desc: "소설·이야기 속 등장인물(캐릭터) 구축", keys: ["등장인물", "캐릭터", "인물", "소설", "구축"] },
+          { label: "창작 원리", desc: "현실 사람들에 대한 관찰과 내면 발견", keys: ["관찰", "발견", "사람", "행동", "이해"] },
+          { label: "핵심 성격", desc: "서서히 구체화되는 점진적인 과정", keys: ["점진", "과정", "서서히", "천천히", "구체"] }
+        ]
+      },
+      {
+        id: 36,
+        category: "수특L 테스트편",
+        title: "수특L TEST 16 (사물의 속성을 이해하기 위한 전제 조건: 감각 개념)",
+        first: {
+          chunks: [
+            ["We cannot have a clear conception", "우리는 명확한 개념을 가질 수 없습니다"],
+            ["of what sourness is", "신맛이 무엇인지에 대한"],
+            ["unless we understand", "우리가 이해하지 않는 한"],
+            ["that it is a smell or taste;", "그것이 냄새나 맛이라는 것을;"],
+            ["and we cannot understand what a smell or a taste is", "그리고 우리는 냄새나 맛이 무엇인지 이해할 수 없습니다"],
+            ["unless we have some conception", "우리가 어떤 개념을 가지고 있지 않는 한"],
+            ["of a sentient animal with the corresponding sense.", "해당 감각을 지닌 지각 있는 동물에 대한"]
+          ],
+          ko: "신맛이 냄새나 맛이라는 점을 이해하지 못하면 신맛이 무엇인지 명확히 이해할 수 없으며, 해당 감각을 지닌 지각 있는 동물에 대한 개념이 없으면 냄새나 맛이 무엇인지 이해할 수 없다.",
+          tip: "unless(= if ~ not) 조건절이 연쇄적으로 이어지며 감각 개념의 전제를 설명합니다."
+        },
+        key: {
+          chunks: [
+            ["It is a condition", "그것은 하나의 조건입니다"],
+            ["on having a clear understanding", "명확한 이해를 갖기 위한"],
+            ["of the concept of sourness", "신맛이라는 개념에 대한"],
+            ["and not a condition", "그리고 조건이 아닙니다"],
+            ["on the concept's application.", "그 개념의 적용(객관적 존재)에 대한"]
+          ],
+          ko: "그것은 신맛이라는 개념을 명확히 이해하기 위한 조건이지, 그 개념이 사물에 적용되기(존재하기) 위한 조건은 아니다.",
+          tip: "이해의 조건과 적용/존재의 조건의 철학적 구별이 핵심입니다."
+        },
+        topic: "신맛이나 색깔 같은 사물의 속성을 명확히 이해하려면 그것을 경험할 수 있는 감각 개념이 전제되어야 하며, 이는 사물 자체의 객관적 존재 조건과는 다르다.",
+        rubric: [
+          { label: "핵심 대상", desc: "신맛·색깔 등 사물의 속성에 대한 개념 이해", keys: ["신맛", "색깔", "속성", "개념", "사물"] },
+          { label: "전제 조건", desc: "해당 감각을 지닌 지각 존재에 대한 이해 필요", keys: ["감각", "지각", "경험", "전제", "조건"] },
+          { label: "핵심 구별", desc: "개념 이해의 조건이지 사물 자체의 존재 조건은 아님", keys: ["이해", "존재", "적용", "다르", "구별"] }
+        ]
+      },
+      {
+        id: 37,
+        category: "수특L 테스트편",
+        title: "수특L TEST 17 (소통을 위한 양방향 도로: 질문할 자유를 가진 회사의 성공)",
+        first: {
+          chunks: [
+            ["In the workplace,", "직장에서,"],
+            ["it's vital", "매우 중요합니다"],
+            ["that communication go both ways.", "소통이 양방향으로 이루어지는 것이"]
+          ],
+          ko: "직장에서는 소통이 양방향으로 이루어지는 것이 매우 중요하다.",
+          tip: "vital 뒤 that절에 should가 생략되어 동사원형 go가 쓰였습니다."
+        },
+        key: {
+          chunks: [
+            ["Not only did this mean", "이것은 ~을 의미했을 뿐만 아니라"],
+            ["they were better informed,", "그들이 정보를 더 잘 공유받았다는 것을,"],
+            ["but over time it instilled", "시간이 지나면서 그것은 스며들게 했습니다"],
+            ["throughout the company", "회사 전체에"],
+            ["a culture of curiosity.", "호기심의 문화를"]
+          ],
+          ko: "이는 직원들이 정보를 더 잘 공유받았음을 의미했을 뿐만 아니라, 시간이 흐르면서 회사 전체에 호기심의 문화를 뿌리내리게 했다.",
+          tip: "부정어구 Not only 문두 도치(did + 주어 + 동사원형)를 확인하세요."
+        },
+        topic: "직장에서 모든 직급의 구성원이 자유롭게 질문하고 대화하는 양방향 소통 문화는 정보 공유와 조직 내 호기심의 문화를 정착시켜 회사를 성공으로 이끈다.",
+        rubric: [
+          { label: "핵심 대상", desc: "직장·회사 내 양방향 소통", keys: ["양방향", "소통", "직장", "회사", "조직", "커뮤니케이션"] },
+          { label: "구체적 작동", desc: "직급에 관계없이 자유롭게 질문·대화하는 환경", keys: ["질문", "자유", "정보", "공유", "직급", "대화"] },
+          { label: "핵심 효과", desc: "호기심 문화 형성과 기업의 성공", keys: ["호기심", "문화", "성공", "성장", "이끌"] }
+        ]
+      },
+      {
+        id: 38,
+        category: "수특L 테스트편",
+        title: "수특L TEST 22 (함께할 때 더 좋다: 너도밤나무의 협력과 자원 공유)",
+        first: {
+          chunks: [
+            ["Doesn't it sound logical", "논리적으로 들리지 않는가"],
+            ["that a tree will grow better", "나무가 더 잘 자랄 것이라는 것이"],
+            ["if bothersome competitors are removed", "성가신 경쟁자들이 제거된다면"],
+            ["so that there's plenty of sunlight", "충분한 햇빛이 있도록"],
+            ["available for its crown", "수관(나무 꼭대기)에 이용 가능한"],
+            ["and plenty of water for its roots?", "그리고 뿌리에 충분한 물이 있도록?"]
+          ],
+          ko: "나무의 수관에 충분한 햇빛이 들고 뿌리에 충분한 물이 공급되도록 성가신 경쟁 나무들을 제거하면 나무가 더 잘 자랄 것이라는 말이 논리적으로 들리지 않는가?",
+          tip: "수사의문문으로 경쟁 제거 통념을 제시한 뒤 숲의 협력 원리로 반전시킵니다."
+        },
+        key: {
+          chunks: [
+            ["It is obviously not", "그것은 명백히 ~이 아닙니다"],
+            ["in a forest's best interest", "숲의 최선의 이익에 부합하는 것이"],
+            ["to lose its weaker members.", "더 약한 구성원들을 잃는 것은"]
+          ],
+          ko: "더 약한 구성원들을 잃는 것은 명백히 숲의 최선의 이익에 부합하지 않는다.",
+          tip: "관용구 'in one's best interest(~에게 최선의 이익이 되는)'를 익혀 두세요."
+        },
+        topic: "너도밤나무는 경쟁자를 제거하기보다 뿌리를 통한 자원 공유와 협력으로 약한 나무를 보호하고 숲의 미기후를 유지함으로써 공동체 전체의 생존과 이익을 도모한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "너도밤나무와 숲 공동체", keys: ["너도밤나무", "나무", "숲", "공동체"] },
+          { label: "작동 원리", desc: "경쟁 제거가 아닌 자원 공유·협력 및 미기후 유지", keys: ["협력", "공유", "자원", "미기후", "경쟁", "보호", "약한"] },
+          { label: "핵심 결론", desc: "숲 전체의 최선의 이익과 생존 도모", keys: ["이익", "생존", "함께", "유지", "도모"] }
+        ]
+      },
+      {
+        id: 39,
+        category: "수특L 테스트편",
+        title: "수특L TEST 23 (예술 속 신체를 통해 읽는 문화)",
+        first: {
+          chunks: [
+            ["When artists represent the human form", "예술가들이 인간의 형태(신체)를 표현할 때"],
+            ["in works of art,", "예술 작품 속에서,"],
+            ["the narratives of culture", "문화의 이야기들이"],
+            ["become embedded in the manner", "방식 속에 깊이 새겨지게 됩니다"],
+            ["in which the body has been fashioned therein.", "그 안에서 신체가 빚어진(표현된)"]
+          ],
+          ko: "예술가들이 예술 작품 속에 인간의 형태를 표현할 때, 문화의 서사가 그 작품 안에서 신체가 빚어진 방식 속에 깊이 새겨진다.",
+          tip: "embedded(깊이 내재된)와 전치사 + 관계대명사(in which)에 주목하세요."
+        },
+        key: {
+          chunks: [
+            ["Artists may introduce a modification", "예술가들은 변형을 도입할 수도 있습니다"],
+            ["in their representation of human forms", "인간 형태에 대한 그들의 표현에"],
+            ["in works of art for various reasons,", "다양한 이유로 예술 작품 속에서,"],
+            ["but the way they depict the human body in art", "하지만 그들이 예술에서 인체를 묘사하는 방식은"],
+            ["mainly reflects the cultural and aesthetic values", "주로 문화적·미적 가치들을 반영합니다"],
+            ["of their time.", "그들 시대의"]
+          ],
+          ko: "예술가들은 다양한 이유로 인체 표현에 변형을 줄 수 있지만, 예술에서 인체를 묘사하는 방식은 주로 그 시대의 문화적·미적 가치를 반영한다.",
+          tip: "the way + 주어 + 동사 구조와 동사 reflects가 글 전체를 요약합니다."
+        },
+        topic: "예술 작품에서 인간의 신체와 복식이 묘사되는 방식은 단순한 사실적 재현을 넘어 그 시대의 문화적 이야기와 미적 이상 및 규범을 반영한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "예술 작품 속 인간 신체(인체·복식) 묘사", keys: ["예술", "신체", "인체", "복식", "묘사", "표현"] },
+          { label: "핵심 요소", desc: "당대의 문화적 서사·미적 가치·규범", keys: ["문화", "미적", "가치", "규범", "이상", "시대"] },
+          { label: "핵심 관계", desc: "신체 표현 방식이 시대 문화를 반영함", keys: ["반영", "드러내", "담", "새겨", "읽"] }
+        ]
+      },
+      {
+        id: 40,
+        category: "수특L 테스트편",
+        title: "수특L TEST 24~25 (영화가 우리 뇌를 속이는 방법: 시각적 지각의 비밀)",
+        first: {
+          chunks: [
+            ["When you consider", "당신이 고려해 볼 때"],
+            ["the nature and process of vision", "시각의 본질과 과정,"],
+            ["and how it can be manipulated,", "그리고 그것이 어떻게 조작될 수 있는지를,"],
+            ["the reason movies work", "영화가 효과를 발휘하는(통하는) 이유가"],
+            ["begins to become clear.", "명확해지기 시작합니다"]
+          ],
+          ko: "시각의 본질과 과정, 그리고 그것이 어떻게 조작될 수 있는지를 생각해 보면 영화가 우리에게 그토록 잘 통하는 이유가 명확해지기 시작한다.",
+          tip: "work는 여기서 '효과를 발휘하다, 잘 통하다'라는 뜻으로 쓰였습니다."
+        },
+        key: {
+          chunks: [
+            ["Movies work so well on us", "영화는 우리에게 매우 잘 통합니다"],
+            ["because they are designed", "그것들이 설계되어 있기 때문에"],
+            ["to appeal to our brains", "우리의 뇌에 호소하도록(맞춰지도록)"],
+            ["— always have been.", "— 언제나 그래 왔듯이"]
+          ],
+          ko: "영화가 우리에게 그토록 잘 통하는 이유는 영화가 언제나 그래 왔듯이 우리의 뇌에 호소하도록 설계되어 있기 때문이다.",
+          tip: "be designed to + 동사원형(~하도록 설계되다)을 파악하세요."
+        },
+        topic: "영화는 단순화된 정적 배경보다 역동적인 움직임과 색채를 우선 처리하는 우리 뇌의 시각적 지각 특성을 공략하도록 설계되었기 때문에 현실처럼 몰입된다.",
+        rubric: [
+          { label: "핵심 대상", desc: "영화와 인간 뇌의 시각적 지각 과정", keys: ["영화", "뇌", "시각", "지각", "착시"] },
+          { label: "작동 원리", desc: "역동적 움직임·색채 강조 및 정적 배경 단순화", keys: ["움직임", "동작", "색채", "배경", "단순", "조작"] },
+          { label: "핵심 결론", desc: "뇌의 지각 특성에 맞춰 설계되어 현실처럼 통함", keys: ["설계", "호소", "통하", "몰입", "속이"] }
+        ]
+      },
+
+      // [수특L 20·22/영독연: 8지문]
+      {
+        id: 41,
+        category: "수특L 20·22/영독연",
+        title: "수특L 20강 Gateway (평범한 현상 이해의 필요성)",
+        first: {
+          chunks: [
+            ["It is much more natural", "훨씬 더 자연스럽습니다"],
+            ["to be surprised by unusual phenomena", "특이한 현상들에 의해 놀라는 것이"],
+            ["like eclipses", "일식(월식)과 같은"],
+            ["than ordinary phenomena", "평범한 현상들보다"],
+            ["like falling bodies", "낙하하는 물체들이나"],
+            ["or the succession of night into day and day into night.", "밤이 낮으로, 낮이 밤으로 이어지는 순환 같은"]
+          ],
+          ko: "낙하하는 물체나 밤과 낮의 순환 같은 평범한 현상보다 일식처럼 특이한 현상에 놀라는 것이 훨씬 더 자연스럽다.",
+          tip: "가주어 It ~ 진주어 to be surprised와 비교급 구문이 결합되었습니다."
+        },
+        key: {
+          chunks: [
+            ["For the physicist,", "물리학자에게 있어서,"],
+            ["understanding the ordinary, the habitual, and the frequent", "평범하고 습관적이며 빈번한 것을 이해하는 것은"],
+            ["thus allows us to account for", "따라서 우리가 설명할 수 있게 해 줍니다"],
+            ["the frightening and the singular.", "두렵고 특이한 현상들을"]
+          ],
+          ko: "따라서 물리학자에게 평범하고 일상적이며 빈번한 현상을 이해하는 것은 두렵고 특이한 현상을 설명할 수 있게 해 준다.",
+          tip: "account for(~을 설명하다)는 필수 어휘입니다."
+        },
+        topic: "일식처럼 특이하고 두려운 자연 현상을 과학적으로 설명하기 위해서는 물체의 낙하나 밤낮의 순환 같은 평범하고 일상적인 현상의 원리를 먼저 이해해야 한다.",
+        rubric: [
+          { label: "핵심 대비", desc: "평범한 일상 현상과 특이한 현상(일식 등)", keys: ["평범", "일상", "특이", "일식", "자연", "현상"] },
+          { label: "선행 조건", desc: "평범하고 빈번한 현상의 원리 이해", keys: ["이해", "원리", "물리", "낙하", "먼저"] },
+          { label: "핵심 결론", desc: "특이하고 기묘한 현상을 설명할 수 있음", keys: ["설명", "해명", "가능", "필요"] }
+        ]
+      },
+      {
+        id: 42,
+        category: "수특L 20·22/영독연",
+        title: "수특L 20강 Exercise 01 (조류의 비행 능력의 이점)",
+        first: {
+          chunks: [
+            ["The ability to fly", "날 수 있는 능력은"],
+            ["is of considerable importance", "상당한 중요성을 지닙니다"],
+            ["in the conservation of avian species.", "조류 종의 보존에 있어서"]
+          ],
+          ko: "비행 능력은 조류 종의 보존에 있어 상당한 중요성을 지닌다.",
+          tip: "'of + 추상명사'는 형용사구와 같은 역할을 합니다."
+        },
+        key: {
+          chunks: [
+            ["Moreover, the manoeuvrability", "게다가, 기동성은"],
+            ["achieved through flight", "비행을 통해 얻어진"],
+            ["allowed birds to search quickly", "새들이 빠르게 탐색하도록 해 주었습니다"],
+            ["over a large area", "넓은 지역에 걸쳐"],
+            ["for both food and shelter,", "먹이와 은신처 모두를,"],
+            ["and to better avoid land-based predators.", "그리고 육상 포식자들을 더 잘 피하도록"]
+          ],
+          ko: "게다가 비행을 통해 얻어진 기동성은 새들이 넓은 지역에서 먹이와 은신처를 빠르게 찾고 육상 포식자를 더 잘 피할 수 있게 해 주었다.",
+          tip: "allowed + 목적어 + to search ... and to avoid 병렬 구조입니다."
+        },
+        topic: "조류의 비행 능력은 새로운 먹이원 접근, 빠른 기동성을 통한 포식자 회피, 서식 영역 확장 및 계절 이동을 가능하게 하여 조류 종의 생존과 보존에 중요하다.",
+        rubric: [
+          { label: "핵심 대상", desc: "조류(새)의 비행 능력과 기동성", keys: ["조류", "새", "비행", "기동성", "날"] },
+          { label: "구체적 이점", desc: "먹이·은신처 탐색, 육상 포식자 회피, 계절 이동", keys: ["먹이", "포식자", "회피", "이동", "영역", "은신처"] },
+          { label: "핵심 결론", desc: "조류 종의 생존과 보존에 큰 기여", keys: ["보존", "생존", "중요", "유리", "이점"] }
+        ]
+      },
+      {
+        id: 43,
+        category: "수특L 20·22/영독연",
+        title: "수특L 20강 Exercise 02 (지구 생태계의 상호 연결성: 숲 시스템)",
+        first: {
+          chunks: [
+            ["People in Western cultures", "서구 문화권의 사람들은"],
+            ["are beginning to tell and act from", "말하고 그에 따라 행동하기 시작하고 있습니다"],
+            ["a new earth story.", "새로운 지구 이야기로부터"]
+          ],
+          ko: "서구 문화권의 사람들은 새로운 지구 이야기를 말하고 그에 따라 행동하기 시작하고 있다.",
+          tip: "새로운 생태적 세계관으로의 전환을 알리는 도입문입니다."
+        },
+        key: {
+          chunks: [
+            ["This story is about", "이 이야기는 ~에 관한 것입니다"],
+            ["all living things", "모든 살아 있는 생명체들이"],
+            ["being connected.", "서로 연결되어 있다는 것"]
+          ],
+          ko: "이 이야기는 모든 살아 있는 존재가 서로 연결되어 있다는 것에 관한 것이다.",
+          tip: "전치사 about의 목적어 동명사 앞에 의미상 주어 all living things가 왔습니다."
+        },
+        topic: "숲은 미생물·식물·동물이 지하 네트워크와 화학 신호를 통해 서로 소통하고 지지하며 전체 생태계를 지탱하는 하나로 연결된 살아 있는 존재이다.",
+        rubric: [
+          { label: "핵심 대상", desc: "숲과 지구 생태계의 모든 생명체", keys: ["숲", "생태계", "지구", "생명체", "식물", "동물", "미생물"] },
+          { label: "작동 원리", desc: "지하 네트워크·화학 신호를 통한 소통과 지지", keys: ["소통", "네트워크", "신호", "지지", "지탱"] },
+          { label: "핵심 결론", desc: "모든 생명체가 하나로 상호 연결되어 있음", keys: ["연결", "하나", "통합", "상호"] }
+        ]
+      },
+      {
+        id: 44,
+        category: "수특L 20·22/영독연",
+        title: "수특L 20강 Exercise 03 (기체에서 유효 농도로서의 부분 압력)",
+        first: {
+          chunks: [
+            ["Simply put,", "간단히 말해서,"],
+            ["pressure corresponds to", "압력은 ~에 상응합니다"],
+            ["concentration in gases.", "기체에서의 농도에"]
+          ],
+          ko: "간단히 말해, 기체에서 압력은 농도에 상응한다.",
+          tip: "correspond to(~에 상응하다)를 통해 압력과 농도를 연결합니다."
+        },
+        key: {
+          chunks: [
+            ["Therefore, partial pressure", "따라서 부분 압력은"],
+            ["can be thought of as", "~로 여겨질 수 있습니다"],
+            ["a kind of effective concentration", "일종의 유효 농도로"],
+            ["in gases.", "기체에서의"]
+          ],
+          ko: "따라서 부분 압력은 기체에서 일종의 유효 농도로 여겨질 수 있다.",
+          tip: "think of A as B의 수동태 'be thought of as B'가 주제를 확정합니다."
+        },
+        topic: "압력이 변해도 부피가 거의 일정한 액체와 달리 기체는 압력에 따라 부피와 단위 부피당 분자 수가 변하므로 부분 압력이 일종의 유효 농도로 작용한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "기체의 부분 압력(액체와 대비)", keys: ["기체", "부분", "압력", "액체"] },
+          { label: "물리적 원리", desc: "압력 변화에 따른 부피·분자 밀도 변화", keys: ["부피", "분자", "변화", "상응"] },
+          { label: "핵심 결론", desc: "기체에서 일종의 유효 농도로 작용함", keys: ["유효", "농도", "작용", "역할"] }
+        ]
+      },
+      {
+        id: 45,
+        category: "수특L 20·22/영독연",
+        title: "수특L 20강 Exercise 04 (인쇄기 발명이 가져온 도서 출판의 혁명)",
+        first: {
+          chunks: [
+            ["When Gutenberg invented", "구텐베르크가 발명했을 때"],
+            ["the printing press around 1440,", "1440년경 인쇄기를,"],
+            ["there was only a single example in Europe:", "유럽에는 단 한 대의 본보기만 있었습니다:"],
+            ["his original in Mainz, Germany.", "독일 마인츠에 있는 그의 원본 인쇄기"]
+          ],
+          ko: "1440년경 구텐베르크가 인쇄기를 발명했을 때, 유럽에는 독일 마인츠에 있는 그의 원본 단 한 대만이 존재했다.",
+          tip: "콜론(:)을 사용해 a single example을 동격으로 설명합니다."
+        },
+        key: {
+          chunks: [
+            ["As demand soared,", "수요가 급증함에 따라,"],
+            ["costs plummeted.", "비용(책값)은 급락했습니다"]
+          ],
+          ko: "수요가 치솟으면서 비용은 급락했다.",
+          tip: "반의어 동사(soared 급등하다 vs. plummeted 급락하다)의 대비가 핵심입니다."
+        },
+        topic: "15세기 구텐베르크의 인쇄기 발명은 유럽 전역으로 빠르게 확산되어 서적 생산량과 수요를 폭발적으로 늘리고 책값을 급락시켜 도서 출판의 혁명을 가져왔다.",
+        rubric: [
+          { label: "핵심 발명", desc: "구텐베르크의 인쇄기 발명과 유럽 확산", keys: ["구텐베르크", "인쇄기", "인쇄술", "발명", "유럽"] },
+          { label: "경제적 변화", desc: "서적 생산·수요 급증 및 비용·책값 급락", keys: ["수요", "생산", "비용", "가격", "책값", "급락", "증가"] },
+          { label: "핵심 결론", desc: "도서 출판과 지식 보급의 대혁명", keys: ["혁명", "출판", "책", "서적", "대중"] }
+        ]
+      },
+      {
+        id: 46,
+        category: "수특L 20·22/영독연",
+        title: "수특L 22강 Exercise 03 (도시 교통 정책 속 지속 가능성의 역설)",
+        first: {
+          chunks: [
+            ["The paradox of sustainability", "지속 가능성의 역설은"],
+            ["emerges strongly", "강하게 드러납니다"],
+            ["in urban transport.", "도시 교통에서"]
+          ],
+          ko: "지속 가능성의 역설은 도시 교통 분야에서 두드러지게 나타난다.",
+          tip: "핵심 주제어 '지속 가능성의 역설(paradox of sustainability)'을 제시합니다."
+        },
+        key: {
+          chunks: [
+            ["Whereas it is possible", "~하는 것은 가능한 반면에"],
+            ["to trade off environmental and health benefits", "환경적·건강상 이익을 맞바꾸는 것은"],
+            ["against economic growth", "경제 성장과"],
+            ["(for that is what has always been done),", "(왜냐하면 그것이 항상 행해져 온 일이므로),"],
+            ["it is logically impossible", "논리적으로 불가능합니다"],
+            ["to trade off environmentally unsustainable growth", "환경적으로 지속 불가능한 성장을 맞바꾸는 것은"],
+            ["against environmental sustainability.", "환경적 지속 가능성과"]
+          ],
+          ko: "경제 성장을 위해 환경적·건강상 이익을 맞바꾸는 것은 가능하지만, 환경적 지속 가능성과 환경적으로 지속 불가능한 성장을 맞바꾸는 것은 논리적으로 불가능하다.",
+          tip: "trade off A against B(A를 B와 맞바꾸다) 구문이 대조적으로 쓰였습니다."
+        },
+        topic: "친환경 지속 가능성을 내세우면서 실제로는 환경을 파괴하는 도시 교통 정책은 위장 친환경(그린워싱)이며, 지속 불가능한 성장과 환경적 지속 가능성은 양립할 수 없다.",
+        rubric: [
+          { label: "핵심 대상", desc: "도시 교통 정책과 지속 가능성의 역설", keys: ["도시", "교통", "지속", "역설", "정책"] },
+          { label: "비판 요소", desc: "친환경을 표방하지만 환경을 파괴하는 위장(그린워싱)", keys: ["그린워싱", "위장", "파괴", "친환경", "성장"] },
+          { label: "핵심 결론", desc: "지속 불가능한 성장과 지속 가능성은 맞바꾸기(양립) 불가능", keys: ["불가능", "양립", "맞바꾸", "모순", "환경"] }
+        ]
+      },
+      {
+        id: 47,
+        category: "수특L 20·22/영독연",
+        title: "영독연 04강 Exercise 05~06 (눈에 보이는 색과 실제 빛의 차이)",
+        first: {
+          chunks: [
+            ["Color vision is a little strange", "색각(색을 보는 시각)은 다소 이상합니다"],
+            ["even in humans,", "심지어 인간에게서조차,"],
+            ["in that the perception of color", "색채의 지각이 ~라는 점에서"],
+            ["does not easily allow us", "우리가 쉽게 ~하도록 허용하지 않는다는"],
+            ["to reconstruct", "재구성하는 것을"],
+            ["the physical spectral properties of an object.", "물체의 물리적 스펙트럼 특성을"]
+          ],
+          ko: "색의 지각이 물체의 물리적 스펙트럼 특성을 쉽게 재구성할 수 있게 해 주지 않는다는 점에서, 색각은 심지어 인간에게서도 다소 기이하다.",
+          tip: "in that(~라는 점에서) 접속사가 색각의 기이함을 설명합니다."
+        },
+        key: {
+          chunks: [
+            ["We are so used to these mixture phenomena", "우리는 이러한 혼합 현상에 너무 익숙해서"],
+            ["that most of us are unaware of", "우리 대부분은 알지 못합니다"],
+            ["how poorly they correspond to the physical world:", "그것들이 물리적 세계와 얼마나 부합하지 않는지를:"],
+            ["the physical stimulus (or stimuli)", "물리적 자극(또는 자극들)은"],
+            ["simply cannot be deduced", "단순히 추론될 수 없습니다"],
+            ["from any single color we see.", "우리가 보는 어떤 단일한 색으로부터도"]
+          ],
+          ko: "우리는 이러한 혼합 현상에 너무 익숙해서 그것들이 물리적 세계와 얼마나 일치하지 않는지 대부분 알지 못한다. 즉, 우리가 보는 단일한 색만으로는 실제 물리적 자극을 추론할 수 없다.",
+          tip: "so ~ that 구문과 수동태 cannot be deduced를 정확히 해석하세요."
+        },
+        topic: "두 음을 따로 구별하는 청각과 달리 인간의 색각은 혼합된 빛을 단일 파장이나 중간색으로 지각하므로 눈에 보이는 색만으로는 실제 빛의 물리적 성질을 추론할 수 없다.",
+        rubric: [
+          { label: "핵심 대상", desc: "인간의 색각(눈에 보이는 색)과 청각 대비", keys: ["색", "색각", "시각", "빛", "청각"] },
+          { label: "지각 원리", desc: "혼합된 빛의 파장을 단일·중간색으로 통합 지각", keys: ["혼합", "파장", "스펙트럼", "중간", "단일"] },
+          { label: "핵심 결론", desc: "보이는 색만으로 실제 물리적 빛의 성질 추론 불가", keys: ["물리", "성질", "추론", "알", "구별", "차이", "불가"] }
+        ]
+      },
+      {
+        id: 48,
+        category: "수특L 20·22/영독연",
+        title: "영독연 06강 Exercise 05~06 (번역에서 발생하는 현지의 잉여)",
+        first: {
+          chunks: [
+            ["In current practices,", "현재의 관행에서,"],
+            ["a translation of a novel", "소설의 번역은"],
+            ["can and must communicate", "전달할 수 있고 전달해야만 합니다"],
+            ["the basic elements of narrative form", "서사 형식의 기본 요소들을"],
+            ["that structure the source text.", "원문 텍스트를 구조화하는"]
+          ],
+          ko: "현재의 관행에서 소설 번역은 원문 텍스트를 구조화하는 서사 형식의 기본 요소들을 전달할 수 있고 또 반드시 전달해야 한다.",
+          tip: "주격 관계대명사 that의 선행사는 the basic elements(복수)입니다."
+        },
+        key: {
+          chunks: [
+            ["But the result will always go beyond", "그러나 그 결과물은 항상 넘어설 것입니다"],
+            ["any communication", "어떠한 단순 전달을"],
+            ["to release", "방출하기 위해(방출하면서)"],
+            ["target-oriented possibilities of meaning.", "도착어(목표 언어) 지향적인 의미의 가능성들을"]
+          ],
+          ko: "하지만 그 번역의 결과물은 단순한 의미 전달을 항상 넘어서서 목표 언어 지향적인 새로운 의미의 가능성들을 방출하게 된다.",
+          tip: "역접 But 뒤의 'target-oriented possibilities of meaning'이 핵심 주제어입니다."
+        },
+        topic: "문학 번역은 원문의 기본 서사 구조를 전달하면서도 도착어 문화의 방언·담론·문체가 결합된 현지의 잉여를 방출하여 목표 언어 중심의 새로운 의미 가능성을 창출한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "소설·문학 번역과 원문의 서사 전달", keys: ["번역", "원문", "서사", "소설", "전달"] },
+          { label: "작동 원리", desc: "도착어의 방언·담론이 만드는 현지의 잉여 방출", keys: ["잉여", "방언", "담론", "문체", "도착어", "목표"] },
+          { label: "핵심 결론", desc: "목표 언어 지향적인 새로운 의미 가능성 창출", keys: ["의미", "가능성", "새로운", "창출", "넘어"] }
+        ]
+      },
+
+      // [교과서 3과: 7지문]
+      {
+        id: 49,
+        category: "교과서 3과",
+        title: "교과서 3과 본문① (인류를 위협해 온 바이러스의 습격)",
+        first: {
+          chunks: [
+            ["It appears that", "~인 것처럼 보입니다"],
+            ["viruses exist solely", "바이러스들이 오로지 존재한다고"],
+            ["to bring suffering to humanity.", "인류에게 고통을 가져오기 위해"]
+          ],
+          ko: "바이러스는 오로지 인류에게 고통을 안겨 주기 위해 존재하는 것처럼 보인다.",
+          tip: "It appears that ~ 구문으로 바이러스에 대한 일반적 통념을 제시합니다."
+        },
+        key: {
+          chunks: [
+            ["And of course,", "그리고 물론,"],
+            ["the recent COVID-19 pandemic", "최근의 코로나19 팬데믹은"],
+            ["has taken several million lives,", "수백만 명의 목숨을 앗아갔으며,"],
+            ["affecting almost every aspect", "거의 모든 측면에 영향을 미쳤습니다"],
+            ["of human life worldwide.", "전 세계 인간 삶의"]
+          ],
+          ko: "그리고 물론, 최근의 코로나19 팬데믹은 수백만 명의 목숨을 앗아가며 전 세계 인간 삶의 거의 모든 측면에 영향을 미쳤다.",
+          tip: "현재완료(has taken)와 분사구문(affecting ~)에 유의하세요."
+        },
+        topic: "독감, 천연두, 최근의 코로나19 팬데믹 등으로 수많은 인명 피해가 발생하면서 많은 사람들은 바이러스를 오로지 인류에게 고통과 위협만 주는 존재로 여긴다.",
+        rubric: [
+          { label: "핵심 대상", desc: "바이러스와 인류 역사 속 전염병", keys: ["바이러스", "인류", "전염병", "인간"] },
+          { label: "구체적 사례", desc: "독감·천연두·코로나19 팬데믹 피해", keys: ["팬데믹", "코로나", "독감", "천연두", "인플루엔자", "피해"] },
+          { label: "핵심 인식", desc: "오로지 고통과 위협만 주는 해로운 존재로 인식", keys: ["고통", "위협", "해", "목숨", "존재"] }
+        ]
+      },
+      {
+        id: 50,
+        category: "교과서 3과",
+        title: "교과서 3과 본문② (팬데믹이 점점 늘어나는 이유)",
+        first: {
+          chunks: [
+            ["Outbreaks of viral diseases", "바이러스성 질병의 발병은"],
+            ["are frequently linked to", "빈번하게 ~와 연관되어 있습니다"],
+            ["contact with wild animals", "야생동물과의 접촉과"],
+            ["such as bats.", "박쥐와 같은"]
+          ],
+          ko: "바이러스성 질병의 발병은 박쥐와 같은 야생동물과의 접촉과 빈번하게 연관되어 있다.",
+          tip: "복수 주어(Outbreaks) + are linked to 수동태 구문입니다."
+        },
+        key: {
+          chunks: [
+            ["These changes have resulted in", "이러한 변화들은 ~라는 결과를 낳았습니다"],
+            ["an increase in interactions", "상호작용의 증가를"],
+            ["between human and wild animals,", "인간과 야생동물 사이의,"],
+            ["meaning more opportunities", "더 많은 기회들을 의미하면서"],
+            ["for the viruses present in wild animals", "야생동물에 존재하는 바이러스들이"],
+            ["to spread to humans.", "인간에게 퍼질 수 있는"]
+          ],
+          ko: "이러한 변화는 인간과 야생동물 간의 상호작용 증가를 초래했고, 이는 야생동물에 존재하는 바이러스가 인간에게 전파될 기회가 더 많아졌음을 의미한다.",
+          tip: "result in과 to부정사의 의미상 주어(for the viruses ~) 구조입니다."
+        },
+        topic: "산업화와 기후 변화로 자연 장벽이 파괴되면서 인간과 야생동물의 접촉이 늘어나 야생 바이러스가 인간에게 전파될 미래 팬데믹 위험이 커지고 있다.",
+        rubric: [
+          { label: "근본 원인", desc: "산업화와 기후 변화로 인한 자연 장벽 파괴", keys: ["산업화", "기후", "장벽", "파괴", "변화", "개발"] },
+          { label: "직접 매개", desc: "인간과 야생동물(박쥐 등)의 접촉·상호작용 증가", keys: ["야생동물", "박쥐", "접촉", "상호작용", "증가"] },
+          { label: "핵심 결과", desc: "바이러스 전파 기회 확대 및 미래 팬데믹 위험 증가", keys: ["팬데믹", "전파", "확산", "위험", "발병", "바이러스"] }
+        ]
+      },
+      {
+        id: 51,
+        category: "교과서 3과",
+        title: "교과서 3과 본문③ (생태계 균형을 유지하는 바이러스)",
+        first: {
+          chunks: [
+            ["What is less commonly known", "덜 일반적으로 알려진 것은"],
+            ["is that viruses play crucial roles", "바이러스들이 중요한 역할을 한다는 것입니다"],
+            ["in supporting much of life on Earth.", "지구상의 많은 생명체를 지탱하는 데 있어서"]
+          ],
+          ko: "덜 알려져 있는 사실은 바이러스가 지구상의 많은 생명체를 지탱하는 데 중요한 역할을 한다는 것이다.",
+          tip: "관계대명사 What절 주어 + 단수동사 is 구문입니다."
+        },
+        key: {
+          chunks: [
+            ["What they do know is", "그들(과학자들)이 정말로 알고 있는 것은 ~입니다"],
+            ["that viruses act as", "바이러스들이 ~로서 작용한다는 것"],
+            ["the primary regulators", "주요 조절자"],
+            ["of bacterial and insect populations.", "박테리아와 곤충 개체 수의"]
+          ],
+          ko: "과학자들이 확실히 알고 있는 것은 바이러스가 박테리아와 곤충 개체 수의 주요 조절자 역할을 한다는 점이다.",
+          tip: "강조의 조동사 do와 'primary regulators(주요 조절자)' 어휘를 기억하세요."
+        },
+        topic: "지구 생명체를 지탱하는 바이러스 연구가 시작되면서 바이러스가 숙주 내 증식 과정을 통해 박테리아와 곤충 개체 수의 주요 조절자로 기능한다는 사실이 밝혀졌다.",
+        rubric: [
+          { label: "핵심 대상", desc: "생태계를 지탱하는 바이러스의 긍정적 역할", keys: ["바이러스", "생태계", "생명", "지탱", "역할"] },
+          { label: "조절 대상", desc: "박테리아와 곤충의 개체 수", keys: ["박테리아", "곤충", "개체", "개체수"] },
+          { label: "핵심 기능", desc: "개체 수의 주요 조절자 및 생태계 균형 유지", keys: ["조절", "균형", "유지", "통제"] }
+        ]
+      },
+      {
+        id: 52,
+        category: "교과서 3과",
+        title: "교과서 3과 본문④ (생명을 지탱하는 바이러스의 역할)",
+        first: {
+          chunks: [
+            ["The greater significance", "더 큰 중요성은"],
+            ["of viruses infecting bacteria", "박테리아를 감염시키는 바이러스들의"],
+            ["is that they play a vital role", "그것들이 필수적인 역할을 한다는 것입니다"],
+            ["in supplying oxygen to our planet.", "우리 지구에 산소를 공급하는 데 있어서"]
+          ],
+          ko: "박테리아를 감염시키는 바이러스의 더 큰 중요성은 그것들이 우리 지구에 산소를 공급하는 데 필수적인 역할을 한다는 점이다.",
+          tip: "주어 The greater significance와 동격 접속사 that절 보어가 연결됩니다."
+        },
+        key: {
+          chunks: [
+            ["In short, without viruses,", "요약하자면, 바이러스가 없다면,"],
+            ["the lack of oxygen", "산소의 부족이"],
+            ["would make it impossible", "그것을 불가능하게 만들 것입니다"],
+            ["for humans to survive.", "인간이 생존하는 것을"]
+          ],
+          ko: "요약하자면, 바이러스가 없다면 산소 부족으로 인해 인간이 생존하는 것이 불가능해질 것이다.",
+          tip: "가정법 without과 5형식 가목적어 it ~ 진목적어 to survive 구문입니다."
+        },
+        topic: "바이러스는 박테리아를 분해해 광합성 해양 플랑크톤에 영양소를 공급함으로써 지구 산소의 절반을 생산하게 하고 곤충 개체 수를 조절해 인류 생존을 지탱한다.",
+        rubric: [
+          { label: "핵심 대상", desc: "박테리아·플랑크톤에 작용하는 바이러스", keys: ["바이러스", "플랑크톤", "박테리아", "영양소"] },
+          { label: "생태적 기능", desc: "지구 산소 공급 및 해충·곤충 개체 수 조절", keys: ["산소", "공급", "곤충", "광합성", "해양"] },
+          { label: "핵심 결론", desc: "바이러스 없이는 인간 생존이 불가능할 만큼 필수적", keys: ["생존", "인간", "필수", "불가능", "유지"] }
+        ]
+      },
+      {
+        id: 53,
+        category: "교과서 3과",
+        title: "교과서 3과 본문⑤ (생명의 진화를 이끈 바이러스)",
+        first: {
+          chunks: [
+            ["Another less recognized role of viruses", "바이러스의 또 다른 덜 알려진 역할은"],
+            ["is their contribution", "그것들의 기여입니다"],
+            ["to the evolution of life on Earth.", "지구상 생명체의 진화에 대한"]
+          ],
+          ko: "바이러스의 또 다른 덜 알려진 역할은 지구상 생명체의 진화에 대한 기여이다.",
+          tip: "contribution to + 명사(evolution) 전치사 호응을 확인하세요."
+        },
+        key: {
+          chunks: [
+            ["Viruses that infected our remote ancestors", "우리의 먼 조상들을 감염시켰던 바이러스들은"],
+            ["more than 130 million years ago", "1억 3천만 년도 더 전에"],
+            ["have been reported", "보고되어 왔습니다"],
+            ["to have served a key function", "핵심적인 기능을 수행했던 것으로"],
+            ["in the development of this vital organ.", "이 필수적인 기관(태반)의 발달에 있어서"]
+          ],
+          ko: "1억 3천만 년도 더 전에 우리의 먼 조상을 감염시켰던 바이러스가 이 필수 기관(태반)의 발달에 핵심적인 기능을 수행했던 것으로 보고되었다.",
+          tip: "완료부정사(to have served)가 주절보다 앞선 과거의 시제를 나타냅니다."
+        },
+        topic: "바이러스는 숙주의 생식 세포에 새로운 DNA를 삽입해 유전적 다양성과 진화를 이끌었으며, 특히 인간 게놈의 일부가 되어 포유류의 태반 발달에 핵심 역할을 했다.",
+        rubric: [
+          { label: "핵심 대상", desc: "생명체의 진화에 기여한 바이러스", keys: ["바이러스", "진화", "생명", "유전"] },
+          { label: "생물학적 기제", desc: "생식 세포에 새로운 DNA 삽입 및 게놈 구성", keys: ["DNA", "게놈", "생식", "세포", "삽입"] },
+          { label: "핵심 사례/결론", desc: "포유류의 태반 발달에 핵심 기능 수행", keys: ["태반", "포유류", "발달", "기여", "핵심"] }
+        ]
+      },
+      {
+        id: 54,
+        category: "교과서 3과",
+        title: "교과서 3과 본문⑥ (질병 치료에 활용되는 바이러스)",
+        first: {
+          chunks: [
+            ["As scientific knowledge about viruses", "바이러스에 관한 과학적 지식이"],
+            ["continues to expand,", "계속해서 확장됨에 따라,"],
+            ["new opportunities for utilizing them", "그것들을 활용하기 위한 새로운 기회들이"],
+            ["in the battle against diseases", "질병과의 싸움에서"],
+            ["are arising.", "생겨나고 있습니다"]
+          ],
+          ko: "바이러스에 대한 과학적 지식이 계속 확장됨에 따라, 질병과의 싸움에서 바이러스를 활용할 새로운 기회들이 생겨나고 있다.",
+          tip: "자동사 are arising(발생하다)은 수동태로 쓰지 않음에 주의하세요."
+        },
+        key: {
+          chunks: [
+            ["If successful,", "만약 성공한다면,"],
+            ["viruses can be manipulated", "바이러스들은 조작될 수 있습니다"],
+            ["to specifically target and destroy cancer cells", "암세포만을 특정해 표적으로 삼아 파괴하도록"],
+            ["while leaving healthy cells unharmed.", "건강한 세포들은 손상되지 않은 상태로 남겨 두면서"]
+          ],
+          ko: "성공한다면, 바이러스를 조작하여 건강한 세포는 손상시키지 않은 채 암세포만을 특정해 표적으로 삼아 파괴하도록 만들 수 있다.",
+          tip: "leave + 목적어 + 과거분사(unharmed)의 5형식 분사구문입니다."
+        },
+        topic: "과학 지식이 확장되면서 바이러스를 유전자 치료의 건강한 유전자 운반체로 쓰거나 건강한 세포를 해치지 않고 암세포만 표적으로 파괴하는 질병 치료에 활용하고 있다.",
+        rubric: [
+          { label: "핵심 대상", desc: "의학·질병 치료에 활용되는 바이러스", keys: ["바이러스", "질병", "치료", "의학", "활용"] },
+          { label: "치료 기법", desc: "유전자 치료 운반체 및 암세포 선택적 표적 파괴", keys: ["유전자", "운반체", "암", "암세포", "표적", "조작"] },
+          { label: "핵심 장점/결론", desc: "건강한 세포 손상 없이 난치병 치료 기회 확대", keys: ["건강", "손상", "파괴", "기회", "개발"] }
+        ]
+      },
+      {
+        id: 55,
+        category: "교과서 3과",
+        title: "교과서 3과 본문⑦ (미래를 바꿀 바이러스 연구)",
+        first: {
+          chunks: [
+            ["We have yet to find out", "우리는 아직 알아내지 못했습니다"],
+            ["how many virus types even exist,", "얼마나 많은 바이러스 유형이 존재하는지조차,"],
+            ["let alone the characteristics of each of them.", "그것들 각각의 특성은 말할 것도 없고"]
+          ],
+          ko: "우리는 바이러스 각각의 특성은 말할 것도 없고, 얼마나 많은 바이러스 유형이 존재하는지조차 아직 알아내지 못했다.",
+          tip: "have yet to + 동사원형(아직 ~하지 못하다)과 let alone 구문입니다."
+        },
+        key: {
+          chunks: [
+            ["The more we learn about viruses, however,", "그러나 우리가 바이러스에 대해 더 많이 알수록,"],
+            ["the better equipped we will be", "우리는 더 잘 갖추어질 것입니다"],
+            ["to use certain viruses for beneficial purposes", "특정 바이러스들을 유익한 목적으로 사용하고"],
+            ["and to develop defenses against viruses", "바이러스에 대항하는 방어책을 개발할 준비가"],
+            ["that could lead to the next pandemic.", "다음 팬데믹으로 이어질 수 있는"]
+          ],
+          ko: "하지만 우리가 바이러스에 대해 더 많이 알수록, 특정 바이러스를 유익한 목적으로 활용하고 다음 팬데믹을 초래할 수 있는 바이러스에 맞서는 방어책을 개발할 준비를 더 잘 갖추게 될 것이다.",
+          tip: "'The 비교급 ~, the 비교급 ~' 구문으로 전체 결론을 마무리합니다."
+        },
+        topic: "아직 미지의 영역이 많은 바이러스의 다양성과 특성을 더 많이 연구하고 알수록 유익한 활용과 차기 팬데믹 방어, 그리고 지구·생태계·인체에 대한 이해를 넓힐 수 있다.",
+        rubric: [
+          { label: "핵심 전제", desc: "미지의 바이러스 다양성과 특성에 대한 연구·이해", keys: ["바이러스", "다양성", "특성", "연구", "알"] },
+          { label: "실용적 효과", desc: "유익한 목적 활용 및 다음 팬데믹 방어책 개발", keys: ["유익", "활용", "방어", "팬데믹", "대비"] },
+          { label: "핵심 결론", desc: "지구·생태계·인체 작동 원리에 대한 깊은 이해", keys: ["이해", "지구", "생태계", "인체", "미래"] }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE & STORAGE
+    // =========================================================================
+    const STORAGE_STAR_KEY = "g2_final_55_stars_v2";
+    const STORAGE_WEAK_KEY = "g2_final_55_weak_v2";
+
+    let state = {
+      activeTab: "study",
+      selectedCategory: "ALL",
+      searchQuery: "",
+      // Tab 1 states
+      showSlash: true,
+      globalMask: false,
+      allPracticeOpen: false,
+      hiddenSentences: new Set(), // keys like "1_first", "1_key"
+      starredIds: new Set(JSON.parse(localStorage.getItem(STORAGE_STAR_KEY) || "[]")),
+      // Tab 2 states
+      weakIds: new Set(JSON.parse(localStorage.getItem(STORAGE_WEAK_KEY) || "[]")),
+      quizScope: "FILTER",       // 'FILTER' | 'ALL55' | 'STARRED' | 'WEAK'
+      quizTargetCount: 55,       // 15 | 30 | 55 | 110 | 165
+      quizPromptType: "MIX",     // 'MIX' | 'FIRST' | 'KEY' | 'CLUE'
+      strictMode: true,          // true = 3/3 required, false = 2/3 required
+      quizDeck: [],              // array of { passageId, promptType, userAnswer, result }
+      quizIndex: 0,
+      sessionStats: {
+        perfect: 0,
+        partial: 0,
+        fail: 0
+      }
+    };
+
+    function saveStorage() {
+      localStorage.setItem(STORAGE_STAR_KEY, JSON.stringify([...state.starredIds]));
+      localStorage.setItem(STORAGE_WEAK_KEY, JSON.stringify([...state.weakIds]));
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    // =========================================================================
+    // 3. FILTERING & TAB NAVIGATION
+    // =========================================================================
+    function getFilteredPassages() {
+      const q = state.searchQuery.trim().toLowerCase();
+      return PASSAGES.filter(p => {
+        if (state.selectedCategory === "STARRED") {
+          if (!state.starredIds.has(p.id)) return false;
+        } else if (state.selectedCategory !== "ALL") {
+          if (p.category !== state.selectedCategory) return false;
+        }
+
+        if (!q) return true;
+        const firstText = p.first.chunks.map(c => c[0]).join(" ").toLowerCase();
+        const keyText = p.key.chunks.map(c => c[0]).join(" ").toLowerCase();
+        const allKeys = p.rubric.flatMap(r => r.keys).join(" ").toLowerCase();
+        return (
+          String(p.id) === q ||
+          p.title.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.topic.toLowerCase().includes(q) ||
+          allKeys.includes(q) ||
+          firstText.includes(q) ||
+          keyText.includes(q)
+        );
+      });
+    }
+
+    function updateHeaderBadges() {
+      document.getElementById("starCountBadge").textContent = state.starredIds.size;
+      const filtered = getFilteredPassages();
+      document.getElementById("filteredCountBadge").textContent = `표시 중: ${filtered.length} / ${PASSAGES.length}지문`;
+      const weakEl = document.getElementById("weakPoolCount");
+      if (weakEl) weakEl.textContent = state.weakIds.size;
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      document.getElementById("tabBtnStudy").classList.toggle("active", tab === "study");
+      document.getElementById("tabBtnQuiz").classList.toggle("active", tab === "quiz");
+      document.getElementById("studyView").classList.toggle("hidden-view", tab !== "study");
+      document.getElementById("quizView").classList.toggle("hidden-view", tab !== "quiz");
+
+      if (tab === "study") {
+        renderStudyList();
+      } else {
+        if (state.quizDeck.length === 0) {
+          rebuildQuizSession(true);
+        } else {
+          renderQuizCard();
+        }
+      }
+    }
+
+    function setCategory(cat) {
+      state.selectedCategory = cat;
+      document.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+      updateHeaderBadges();
+      if (state.activeTab === "study") {
+        renderStudyList();
+      } else if (state.quizScope === "FILTER") {
+        rebuildQuizSession(true);
+      }
+    }
+
+    function handleSearch(val) {
+      state.searchQuery = val;
+      document.getElementById("searchClearBtn").style.display = val ? "block" : "none";
+      updateHeaderBadges();
+      if (state.activeTab === "study") {
+        renderStudyList();
+      } else if (state.quizScope === "FILTER") {
+        rebuildQuizSession(true);
+      }
+    }
+
+    function clearSearch() {
+      const input = document.getElementById("searchInput");
+      input.value = "";
+      handleSearch("");
+      input.focus();
+    }
+
+    function toggleStar(id) {
+      if (state.starredIds.has(id)) {
+        state.starredIds.delete(id);
+      } else {
+        state.starredIds.add(id);
+      }
+      saveStorage();
+      updateHeaderBadges();
+      if (state.activeTab === "study") {
+        renderStudyList();
+      } else {
+        renderQuizCard();
+      }
+    }
+
+    // =========================================================================
+    // 4. TAB 1: INTENSIVE READING (UNIFIED DIRECT + FULL TRANSLATION HIDE)
+    // =========================================================================
+    function toggleSlash() {
+      state.showSlash = !state.showSlash;
+      const btn = document.getElementById("btnToggleSlash");
+      btn.textContent = `✂️ 끊어 읽기(/) 표시: ${state.showSlash ? "ON" : "OFF"}`;
+      btn.classList.toggle("on-indigo", state.showSlash);
+      renderStudyList();
+    }
+
+    function toggleMask() {
+      state.globalMask = !state.globalMask;
+      state.hiddenSentences.clear();
+      const btn = document.getElementById("btnToggleMask");
+      btn.textContent = `🙈 전체 해석 가리기 (직독직해+전체해석): ${state.globalMask ? "ON" : "OFF"}`;
+      btn.classList.toggle("on-amber", state.globalMask);
+      renderStudyList();
+    }
+
+    function toggleAllPractice() {
+      state.allPracticeOpen = !state.allPracticeOpen;
+      const btn = document.getElementById("btnToggleAllPractice");
+      btn.textContent = `✏️ 직접 해석 연습창 열기: ${state.allPracticeOpen ? "ON" : "OFF"}`;
+      btn.classList.toggle("on-emerald", state.allPracticeOpen);
+      renderStudyList();
+    }
+
+    function toggleSingleSentenceHide(passageId, type) {
+      const key = `${passageId}_${type}`;
+      const block = document.getElementById(`sent_block_${key}`);
+      if (!block) return;
+
+      const currentlyHidden = block.dataset.hidden === "true";
+      const nextHidden = !currentlyHidden;
+      block.dataset.hidden = nextHidden ? "true" : "false";
+
+      if (nextHidden) {
+        state.hiddenSentences.add(key);
+      } else {
+        state.hiddenSentences.delete(key);
+      }
+
+      // Synchronize BOTH direct-translation chunk badges AND bottom full translation box
+      block.querySelectorAll(".chunk-ko").forEach(chip => {
+        chip.classList.toggle("masked", nextHidden);
+      });
+      const transBox = block.querySelector(".trans-box");
+      if (transBox) {
+        transBox.classList.toggle("hidden", nextHidden);
+      }
+      const btn = block.querySelector(".single-hide-btn");
+      if (btn) {
+        btn.textContent = nextHidden ? "👁️ 이 문장 해석 보기" : "🙈 이 문장 해석 숨기기";
+        btn.classList.toggle("active-hide", nextHidden);
+      }
+    }
+
+    function peekChunk(el) {
+      if (el.classList.contains("masked")) {
+        el.classList.remove("masked");
+      } else {
+        const block = el.closest(".sentence-block");
+        if (block && block.dataset.hidden === "true") {
+          el.classList.add("masked");
+        }
+      }
+    }
+
+    function togglePracticeBox(boxId, btnEl) {
+      const box = document.getElementById(boxId);
+      if (!box) return;
+      const isOpen = box.classList.toggle("open");
+      btnEl.textContent = isOpen ? "✏️ 연습창 닫기" : "✏️ 직접 해석 연습창";
+    }
+
+    function toggleTopicBox(boxId, btnEl) {
+      const box = document.getElementById(boxId);
+      if (!box) return;
+      const isOpen = box.classList.toggle("open");
+      btnEl.querySelector(".arrow").textContent = isOpen ? "▲ 접기" : "▼ 펼치기";
+    }
+
+    function getCategoryClass(cat) {
+      if (cat === "10월 모고 18~30") return "";
+      if (cat === "10월 모고 31~45") return "c-m2";
+      if (cat === "수특L 20·22/영독연") return "c-sl";
+      if (cat === "수특L 테스트편") return "c-test";
+      return "c-text";
+    }
+
+    function renderSentenceHTML(passageId, type, sentObj) {
+      const isKey = type === "key";
+      const key = `${passageId}_${type}`;
+      const isHidden = state.globalMask || state.hiddenSentences.has(key);
+      const labelText = isKey ? "핵심/요지 문장 (Key / Thesis Sentence)" : "첫 문장 (First Sentence)";
+      const pracId = `prac_${key}`;
+
+      let engHTML = "";
+      if (state.showSlash) {
+        const units = sentObj.chunks.map(([en, ko]) => {
+          return `<span class="chunk-unit"><span class="chunk-en">${escapeHTML(en)}</span><span class="chunk-ko ${isHidden ? "masked" : ""}" onclick="peekChunk(this)" title="클릭하여 직독직해 힌트 토글">${escapeHTML(ko)}</span></span>`;
+        });
+        engHTML = `<div class="chunk-flow">${units.join('<span class="slash-sep">/</span>')}</div>`;
+      } else {
+        const plain = sentObj.chunks.map(c => c[0]).join(" ");
+        engHTML = `<div class="plain-eng">${escapeHTML(plain)}</div>`;
+      }
+
+      return `
+        <div id="sent_block_${key}" data-hidden="${isHidden ? "true" : "false"}" class="sentence-block ${isKey ? "key-block" : "first-block"}">
+          <div class="sent-label-row">
+            <span class="sent-badge ${isKey ? "key" : "first"}">${labelText}</span>
+            <div class="sent-actions">
+              <button class="mini-btn" onclick="togglePracticeBox('${pracId}', this)">${state.allPracticeOpen ? "✏️ 연습창 닫기" : "✏️ 직접 해석 연습창"}</button>
+              <button class="mini-btn single-hide-btn ${isHidden ? "active-hide" : ""}" onclick="toggleSingleSentenceHide(${passageId}, '${type}')">${isHidden ? "👁️ 이 문장 해석 보기" : "🙈 이 문장 해석 숨기기"}</button>
+            </div>
+          </div>
+          ${engHTML}
+          <div id="${pracId}" class="practice-box ${state.allPracticeOpen ? "open" : ""}">
+            <textarea class="practice-input" placeholder="여기에 직접 한국어 해석을 적어본 뒤 정답 해석과 비교해 보세요..."></textarea>
+          </div>
+          <div class="trans-box ${isHidden ? "hidden" : ""}">
+            <div class="trans-ko">🇰🇷 ${escapeHTML(sentObj.ko)}</div>
+            <div class="tip-ko">💡 <strong>구문 &amp; 독해 포인트:</strong> ${escapeHTML(sentObj.tip)}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStudyList() {
+      updateHeaderBadges();
+      const container = document.getElementById("passageList");
+      const list = getFilteredPassages();
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <p style="font-size:1.08rem; font-weight:800; margin-bottom:6px;">조건에 맞는 지문이 없습니다.</p>
+            <p style="font-size:0.88rem;">검색어를 지우거나 상단에서 '전체 (55지문)' 카테고리를 선택해 주세요.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list.map(p => {
+        const isStar = state.starredIds.has(p.id);
+        const topicId = `topic_${p.id}`;
+        return `
+          <article class="passage-card">
+            <div class="card-header">
+              <div class="card-title-wrap">
+                <span class="cat-tag ${getCategoryClass(p.category)}">${escapeHTML(p.category)}</span>
+                <h2 class="card-title">#${p.id}. ${escapeHTML(p.title)}</h2>
+              </div>
+              <button class="star-btn ${isStar ? "starred" : ""}" onclick="toggleStar(${p.id})" title="중요 지문 찜하기">
+                ${isStar ? "⭐" : "☆"}
+              </button>
+            </div>
+            <div class="card-body">
+              ${renderSentenceHTML(p.id, "first", p.first)}
+              ${renderSentenceHTML(p.id, "key", p.key)}
+              <div class="topic-footer">
+                <button class="topic-toggle-btn" onclick="toggleTopicBox('${topicId}', this)">
+                  <span>🎯 모범 주제 요약 &amp; 3대 필수 채점 기준 확인</span>
+                  <span class="arrow">▼ 펼치기</span>
+                </button>
+                <div id="${topicId}" class="topic-content">
+                  <div>📌 ${escapeHTML(p.topic)}</div>
+                  <div class="pillar-preview-grid">
+                    ${p.rubric.map((r, idx) => `
+                      <div class="pillar-mini-card">
+                        <div style="font-weight:800;">요소 ${idx + 1}. ${escapeHTML(r.label)}</div>
+                        <div>${escapeHTML(r.desc)}</div>
+                      </div>
+                    `).join("")}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 5. TAB 2: EXPANDED QUESTION POOL & STRICT 3-PILLAR RUBRIC GRADER
+    // =========================================================================
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function setQuizScope(scope) {
+      state.quizScope = scope;
+      document.querySelectorAll("[data-qscope]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.qscope === scope);
+      });
+      rebuildQuizSession(true);
+    }
+
+    function setQuizCount(count) {
+      state.quizTargetCount = count;
+      document.querySelectorAll("[data-qcount]").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.qcount) === count);
+      });
+      rebuildQuizSession(true);
+    }
+
+    function setQuizPromptType(ptype) {
+      state.quizPromptType = ptype;
+      document.querySelectorAll("[data-qtype]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.qtype === ptype);
+      });
+      rebuildQuizSession(true);
+    }
+
+    function setStrictMode(isStrict) {
+      state.strictMode = isStrict;
+      document.getElementById("btnStrictOn").classList.toggle("active-strict", isStrict);
+      document.getElementById("btnStrictOff").classList.toggle("active-amber", !isStrict);
+      renderQuizCard();
+    }
+
+    function getScopePassagePool() {
+      if (state.quizScope === "ALL55") return [...PASSAGES];
+      if (state.quizScope === "STARRED") return PASSAGES.filter(p => state.starredIds.has(p.id));
+      if (state.quizScope === "WEAK") return PASSAGES.filter(p => state.weakIds.has(p.id));
+      return getFilteredPassages();
+    }
+
+    function rebuildQuizSession(resetStats) {
+      const pool = getScopePassagePool();
+      if (resetStats) {
+        state.sessionStats = { perfect: 0, partial: 0, fail: 0 };
+        state.quizIndex = 0;
+      }
+
+      if (pool.length === 0) {
+        state.quizDeck = [];
+        renderQuizCard();
+        return;
+      }
+
+      const target = state.quizTargetCount;
+      const typesCycle =
+        state.quizPromptType === "MIX"
+          ? ["FIRST", "KEY", "CLUE"]
+          : [state.quizPromptType];
+
+      // Build expanded deck up to target count by cycling through shuffled passages & prompt types
+      let generated = [];
+      let round = 0;
+      while (generated.length < target) {
+        const shuffledPool = shuffleArray(pool);
+        for (let i = 0; i < shuffledPool.length && generated.length < target; i++) {
+          const p = shuffledPool[i];
+          const pType = typesCycle[(round + i) % typesCycle.length];
+          generated.push({
+            passageId: p.id,
+            promptType: pType,
+            userAnswer: "",
+            result: null // { tier: 'perfect'|'partial'|'fail', metCount, pillars, warning }
+          });
+        }
+        round++;
+      }
+
+      state.quizDeck = generated;
+      state.quizIndex = 0;
+      renderQuizCard();
+    }
+
+    function normalizeKoreanText(str) {
+      return String(str || "")
+        .toLowerCase()
+        .replace(/[\s.,!?'"()\[\]~·\-:;]/g, "")
+        .replace(/(은|는|이|가|을|를|에|에서|의|로|으로|와|과|도|만|이다|한다|된다|하다|함|됨|인|적)/g, "");
+    }
+
+    function evaluateRubricForPassage(passage, userRaw) {
+      const trimmed = userRaw.trim();
+      const nonSpaceLen = trimmed.replace(/\s+/g, "").length;
+
+      if (nonSpaceLen < 8) {
+        return {
+          tier: "fail",
+          metCount: 0,
+          warning: "⚠️ 서술 길이가 너무 짧습니다(공백 제외 8자 미만). 핵심 대상·원리·결론을 포함한 완전한 한 문장으로 서술해 주세요.",
+          pillars: passage.rubric.map(r => ({
+            label: r.label,
+            desc: r.desc,
+            met: false,
+            matchedKeys: []
+          }))
+        };
+      }
+
+      const normUser = normalizeKoreanText(trimmed);
+      const evaluatedPillars = passage.rubric.map(r => {
+        const matchedKeys = r.keys.filter(k => normUser.includes(normalizeKoreanText(k)));
+        return {
+          label: r.label,
+          desc: r.desc,
+          met: matchedKeys.length >= 1,
+          matchedKeys
+        };
+      });
+
+      const metCount = evaluatedPillars.filter(ep => ep.met).length;
+      const requiredCount = state.strictMode ? 3 : 2;
+
+      let tier = "fail";
+      if (metCount === 3) {
+        tier = "perfect";
+      } else if (metCount >= requiredCount) {
+        tier = "perfect"; // Passed under standard mode (2/3)
+      } else if (metCount === 2) {
+        tier = "partial"; // Strict mode requires 3/3, so 2/3 is partial
+      } else {
+        tier = "fail";
+      }
+
+      return {
+        tier,
+        metCount,
+        warning: "",
+        pillars: evaluatedPillars
+      };
+    }
+
+    function updateSessionStatsFromDeck() {
+      let perfect = 0;
+      let partial = 0;
+      let fail = 0;
+      state.quizDeck.forEach(item => {
+        if (!item.result) return;
+        if (item.result.tier === "perfect") perfect++;
+        else if (item.result.tier === "partial") partial++;
+        else fail++;
+      });
+      state.sessionStats = { perfect, partial, fail };
+    }
+
+    function submitQuizAnswer(isRefinement) {
+      const item = state.quizDeck[state.quizIndex];
+      if (!item) return;
+      const passage = PASSAGES.find(p => p.id === item.passageId);
+      if (!passage) return;
+
+      const inputId = isRefinement ? "refineUserAnswer" : "quizUserAnswer";
+      const ta = document.getElementById(inputId);
+      const raw = (ta ? ta.value : "").trim();
+      if (!raw) {
+        if (ta) ta.focus();
+        return;
+      }
+
+      const evalRes = evaluateRubricForPassage(passage, raw);
+      item.userAnswer = raw;
+      item.result = evalRes;
+
+      if (evalRes.tier === "perfect") {
+        state.weakIds.delete(passage.id);
+      } else {
+        state.weakIds.add(passage.id);
+      }
+      saveStorage();
+      updateHeaderBadges();
+      updateSessionStatsFromDeck();
+      renderQuizCard();
+    }
+
+    function manualPassCurrent() {
+      const item = state.quizDeck[state.quizIndex];
+      if (!item || !item.result) return;
+      item.result.tier = "perfect";
+      item.result.metCount = 3;
+      item.result.pillars.forEach(pl => {
+        if (!pl.met) {
+          pl.met = true;
+          pl.matchedKeys = ["자가 보완 인정"];
+        }
+      });
+      state.weakIds.delete(item.passageId);
+      saveStorage();
+      updateHeaderBadges();
+      updateSessionStatsFromDeck();
+      renderQuizCard();
+    }
+
+    function goQuizStep(delta) {
+      if (state.quizDeck.length === 0) return;
+      state.quizIndex = (state.quizIndex + delta + state.quizDeck.length) % state.quizDeck.length;
+      renderQuizCard();
+    }
+
+    function retryWeakInCurrentSession() {
+      const weakItems = state.quizDeck.filter(it => it.result && it.result.tier !== "perfect");
+      if (weakItems.length === 0) return;
+      state.quizDeck = weakItems.map(it => ({
+        passageId: it.passageId,
+        promptType: it.promptType,
+        userAnswer: "",
+        result: null
+      }));
+      state.quizIndex = 0;
+      updateSessionStatsFromDeck();
+      renderQuizCard();
+    }
+
+    function getPromptTypeLabel(ptype) {
+      if (ptype === "FIRST") return "유형 1 · 첫 문장 추론 (First Sentence Only)";
+      if (ptype === "KEY") return "유형 2 · 핵심 요지 추론 (Key Sentence Only)";
+      return "유형 3 · 실전 심화 (첫 문장 + 핵심 키워드 단서)";
+    }
+
+    function renderQuizCard() {
+      updateHeaderBadges();
+      const container = document.getElementById("quizCardContainer");
+      const total = state.quizDeck.length;
+      const { perfect, partial, fail } = state.sessionStats;
+      const answeredTotal = perfect + partial + fail;
+      const acc = answeredTotal > 0 ? Math.round((perfect / answeredTotal) * 100) : 0;
+
+      document.getElementById("statPos").textContent = total > 0 ? `${state.quizIndex + 1} / ${total}` : "0 / 0";
+      document.getElementById("statPerfect").textContent = perfect;
+      document.getElementById("statPartial").textContent = partial;
+      document.getElementById("statFail").textContent = fail;
+      document.getElementById("statAcc").textContent = `${acc}%`;
+
+      if (total === 0) {
+        document.getElementById("quizProgressBar").style.width = "0%";
+        container.innerHTML = `
+          <div class="empty-state">
+            <p style="font-size:1.1rem; font-weight:800; margin-bottom:6px;">
+              ${state.quizScope === "WEAK" ? "🎉 현재 오답·부분정답으로 남은 지문이 없습니다!" : "출제할 지문이 없습니다."}
+            </p>
+            <p style="font-size:0.88rem; margin-bottom:14px;">출제 범위를 '전 범위 (55지문)' 또는 '현재 선택 필터 지문'으로 전환해 보세요.</p>
+            <button class="primary-btn" onclick="setQuizScope('ALL55')">전 범위 (55지문)로 출제하기</button>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.quizIndex >= total) state.quizIndex = 0;
+      const item = state.quizDeck[state.quizIndex];
+      const p = PASSAGES.find(x => x.id === item.passageId);
+      const pct = Math.round(((state.quizIndex + 1) / total) * 100);
+      document.getElementById("quizProgressBar").style.width = `${pct}%`;
+
+      const firstEng = p.first.chunks.map(c => c[0]).join(" ");
+      const keyEng = p.key.chunks.map(c => c[0]).join(" ");
+      const isStar = state.starredIds.has(p.id);
+      const clueWords = p.rubric.map(r => r.keys[0]).join(" · ");
+
+      let promptHTML = "";
+      if (item.promptType === "FIRST") {
+        promptHTML = `
+          <div class="quiz-sent-box">
+            <span class="quiz-sent-label">FIRST SENTENCE (첫 문장만 보고 지문 전체 주제를 도출하세요)</span>
+            <div class="quiz-eng-text">${escapeHTML(firstEng)}</div>
+          </div>
+        `;
+      } else if (item.promptType === "KEY") {
+        promptHTML = `
+          <div class="quiz-sent-box key-type">
+            <span class="quiz-sent-label" style="color:var(--emerald-dark);">KEY / THESIS SENTENCE (핵심/요지 문장을 바탕으로 주제를 완성하세요)</span>
+            <div class="quiz-eng-text">${escapeHTML(keyEng)}</div>
+          </div>
+        `;
+      } else {
+        promptHTML = `
+          <div class="quiz-sent-box">
+            <span class="quiz-sent-label">FIRST SENTENCE (첫 문장)</span>
+            <div class="quiz-eng-text">${escapeHTML(firstEng)}</div>
+          </div>
+          <div class="quiz-sent-box hint-type">
+            <span class="quiz-sent-label" style="color:var(--amber-dark);">🔑 핵심 개념 단서 (3가지 요소를 모두 엮어 서술하세요)</span>
+            <div class="quiz-eng-text" style="font-size:0.95rem; color:#78350f;">${escapeHTML(clueWords)}</div>
+          </div>
+        `;
+      }
+
+      let feedbackHTML = "";
+      if (item.result) {
+        const res = item.result;
+        const tierCls =
+          res.tier === "perfect" ? "tier-perfect" : res.tier === "partial" ? "tier-partial" : "tier-fail";
+        const statusTitle =
+          res.tier === "perfect"
+            ? `✅ 완벽 통과! (${res.metCount}/3 핵심 요소 충족)`
+            : res.tier === "partial"
+            ? `⚠️ 부분 정답 / 보완 필요 (${res.metCount}/3 충족 — 누락된 1개 요소를 보완해 보세요)`
+            : `❌ 오답 / 재도전 필요 (${res.metCount}/3 충족)`;
+
+        const missingNames = res.pillars.filter(pl => !pl.met).map(pl => pl.label).join(", ");
+
+        feedbackHTML = `
+          <div class="feedback-panel ${tierCls}">
+            <div class="fb-header-row">
+              <div class="fb-status">${statusTitle}</div>
+              <span style="font-size:0.78rem; font-weight:800; color:#475569;">${escapeHTML(p.title)}</span>
+            </div>
+
+            ${res.warning ? `<div style="font-size:0.86rem; font-weight:700; color:#9f1239; margin-bottom:10px;">${escapeHTML(res.warning)}</div>` : ""}
+
+            <div class="rubric-cards">
+              ${res.pillars.map((pl, idx) => `
+                <div class="rubric-item ${pl.met ? "met" : "missed"}">
+                  <div class="rubric-item-top">
+                    <span>요소 ${idx + 1}. ${escapeHTML(pl.label)}</span>
+                    <span>${pl.met ? "✅ 충족" : "❌ 누락"}</span>
+                  </div>
+                  <div class="rubric-item-desc">${escapeHTML(pl.desc)}</div>
+                  <div class="rubric-item-match">
+                    ${pl.met ? `인식 키워드: <b>${escapeHTML(pl.matchedKeys.join(", "))}</b>` : "답안에 해당 핵심 의미가 빠졌습니다."}
+                  </div>
+                </div>
+              `).join("")}
+            </div>
+
+            <div class="fb-model">
+              <div style="font-size:0.77rem; color:#64748b; margin-bottom:4px;">📖 모범 주제 답안</div>
+              ${escapeHTML(p.topic)}
+            </div>
+
+            ${res.tier !== "perfect" ? `
+              <div class="refine-box">
+                <div style="font-size:0.82rem; font-weight:800; color:#92400e; margin-bottom:6px;">
+                  ✍️ 누락된 요소(<b>${escapeHTML(missingNames)}</b>)를 포함해 문장을 다듬어 재제출하세요:
+                </div>
+                <textarea id="refineUserAnswer" class="quiz-textarea" style="min-height:68px; margin-top:4px; margin-bottom:8px;">${escapeHTML(item.userAnswer)}</textarea>
+                <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                  <button class="primary-btn" style="background:var(--amber);" onclick="submitQuizAnswer(true)">보완 답안 재채점하기</button>
+                  <button class="approve-btn" onclick="manualPassCurrent()">✅ 맥락상 충분함 (통과 인정)</button>
+                </div>
+              </div>
+            ` : ""}
+
+            <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+              <button class="primary-btn" onclick="goQuizStep(1)">다음 문제로 이동 →</button>
+              ${(partial + fail) > 0 ? `<button class="secondary-btn" onclick="retryWeakInCurrentSession()">🔁 현재 세트 오답·부분정답(${partial + fail}문항)만 바로 재시험</button>` : ""}
+            </div>
+          </div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div class="quiz-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
+              <span class="cat-tag ${getCategoryClass(p.category)}">${escapeHTML(p.category)}</span>
+              <span class="qtype-badge">${getPromptTypeLabel(item.promptType)}</span>
+              <span style="font-weight:800; font-size:0.88rem; color:#475569;">(원문 #${p.id})</span>
+            </div>
+            <button class="star-btn ${isStar ? "starred" : ""}" onclick="toggleStar(${p.id})" title="중요 지문 찜하기">
+              ${isStar ? "⭐" : "☆"}
+            </button>
+          </div>
+
+          ${promptHTML}
+
+          <div class="rubric-guide-bar">
+            <span>📋 3대 필수 채점 요소:</span>
+            <span>① ${escapeHTML(p.rubric[0].label)}</span>
+            <span>·</span>
+            <span>② ${escapeHTML(p.rubric[1].label)}</span>
+            <span>·</span>
+            <span>③ ${escapeHTML(p.rubric[2].label)}</span>
+          </div>
+
+          <label for="quizUserAnswer" style="display:block; font-size:0.87rem; font-weight:800; color:#1e293b; margin-top:12px;">
+            ✍️ 위 3가지 핵심 요소가 모두 드러나도록 한국어 주제문을 작성하세요 (Enter로 즉시 채점):
+          </label>
+          <textarea id="quizUserAnswer" class="quiz-textarea" placeholder="핵심 대상, 작동 원리(대조·조건), 핵심 결론이 모두 포함되게 한 문장으로 서술하세요.">${escapeHTML(item.userAnswer)}</textarea>
+
+          <div class="quiz-btn-row">
+            <button class="primary-btn" onclick="submitQuizAnswer(false)">꼼꼼 루브릭 채점하기 (Enter)</button>
+            <button class="secondary-btn" onclick="goQuizStep(-1)">← 이전 문항</button>
+            <button class="secondary-btn" onclick="goQuizStep(1)">건너뛰기 / 다음 →</button>
+          </div>
+
+          ${feedbackHTML}
+        </div>
+      `;
+
+      const ta = document.getElementById("quizUserAnswer");
+      if (ta) {
+        ta.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" && !e.shiftKey) {
+            e.preventDefault();
+            submitQuizAnswer(false);
+          }
+        });
+        if (!item.result) ta.focus();
+      }
+    }
+
+    // =========================================================================
+    // 6. INITIALIZATION
+    // =========================================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      updateHeaderBadges();
+      renderStudyList();
+    });
+  </script>
+</body>
+</html>
